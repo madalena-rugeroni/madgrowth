@@ -31,7 +31,7 @@ em,.serif{font-family:var(--f-s);font-style:italic;font-weight:400;letter-spacin
 .hd{position:fixed;inset:0 0 auto;z-index:40;color:var(--ink);background:transparent;transition:background-color .3s,box-shadow .3s}
 .hd.sc{background:var(--paper);box-shadow:0 1px 0 var(--rule)}
 .hd .w{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:76px;gap:20px}
-.logo{font:600 21px/1 var(--f-d);letter-spacing:-.05em}
+.logo{font:600 21px/1 var(--f-d);letter-spacing:-.05em;display:inline-flex;align-items:center;gap:6px}.logo img{width:22px;height:22px;display:block;margin-top:-2px}
 .logo sup{font:400 11px var(--f-m);margin-left:2px}
 .hd nav{display:flex;gap:28px;font-size:14px}
 .hd .cta{justify-self:end;font-size:14px}
