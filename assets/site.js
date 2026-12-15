@@ -71,21 +71,27 @@
     paint();
   }
 
-  // Newsletter signup: post to Kit without leaving the page
+  // Waiting-list pop-up: "Join the waiting list" opens it in place instead of scrolling to the footer
+  const wlm = document.getElementById('wlm');
+  if (wlm && wlm.showModal) {
+    document.addEventListener('click', e => {
+      const a = e.target.closest('a[href="#waitlist"]');
+      if (!a) return;
+      e.preventDefault();
+      wlm.showModal();
+      if (window.MGutil) MGutil.track('waitlist_modal_open', {page: location.pathname});
+    });
+    wlm.querySelector('.x').addEventListener('click', () => wlm.close());
+    wlm.addEventListener('click', e => { if (e.target === wlm) wlm.close(); });   // click outside the card
+  }
+
+  // Email signups: subscribe through Kit in the background and thank the visitor in place.
+  // Kit then runs the form's automations (tags, welcome sequence) as usual.
   for (const f of document.querySelectorAll('form[data-kit]')) {
     f.addEventListener('submit', e => {
-      // Outside madgrowth.io (a preview that can't reach Kit in the background), send the form straight
-      // to Kit in a new tab: it happens on the click itself, so the browser allows it.
-      if (!/(^|\.)madgrowth\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {
-        f.target = '_blank';
-        const ok = f.querySelector('.ok');
-        ok.innerHTML = 'Kit opened in a new tab: confirm there, then check your inbox. No tab? <a class="ul" target="_blank" rel="noopener" href="https://madgrowth.kit.com/madgrowth">Subscribe on Kit</a>.';
-        ok.hidden = false;
-        return;
-      }
       e.preventDefault();
-      const ok = f.querySelector('.ok'), err = f.querySelector('.err'), b = f.querySelector('button');
-      ok.hidden = err.hidden = true; b.disabled = true;
+      const ok = f.querySelector('.ok'), err = f.querySelector('.err'), b = f.querySelector('button'), label = b.innerHTML;
+      ok.hidden = err.hidden = true; b.disabled = true; b.textContent = 'Sending…';
       fetch(f.action, {method: 'POST', body: new FormData(f), headers: {Accept: 'application/json'}})
         .then(r => { if (!r.ok) throw 0; return r.json().catch(() => ({})); })
         .then(j => {
@@ -94,20 +100,13 @@
           ok.hidden = false; f.querySelector('.row').hidden = true;
           if (window.MGutil) MGutil.track(f.dataset.event || 'newsletter_subscribe', {page: location.pathname});
         })
-        .catch(e => {
-          // A network error (not a Kit refusal) means the browser blocked the call,
-          // e.g. inside a sandboxed preview. Send the visitor to Kit's own signup page.
-          if (e instanceof TypeError) {
-            // the request was blocked (a strict page or browser): post the form to Kit directly, in a new tab
-            f.target = '_blank';
-            HTMLFormElement.prototype.submit.call(f);
-            ok.innerHTML = 'Almost there: confirm on the Kit tab that just opened. No tab? <a class="ul" target="_blank" rel="noopener" href="https://madgrowth.kit.com/madgrowth">Subscribe on Kit</a>.';
-            ok.hidden = false;
-            return;
-          }
+        .catch(x => {
+          // The browser blocked the call (an ad blocker or a strict setting): send the form to Kit
+          // in this tab instead, so the signup still goes through and Kit shows its own thank-you page.
+          if (x instanceof TypeError) { HTMLFormElement.prototype.submit.call(f); return; }
           err.hidden = false;
         })
-        .finally(() => { b.disabled = false; });
+        .finally(() => { b.disabled = false; b.innerHTML = label; });
     });
   }
 
