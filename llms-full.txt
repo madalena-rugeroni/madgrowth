@@ -8,7 +8,7 @@
 - [Build a portfolio career](https://www.madgrowth.io/portfolio-career/): two ways to turn your experience into income you own.
   - [The Agent Stack](https://www.madgrowth.io/stack/): Founding discount: €399 instead of €499, until 31 January 2027. One-time. 17 AI agents that run in Claude as skills and take you from idea to a launched, priced offer: customer interviews, ICP, offer, pricing, positioning, messaging, go/no-go, landing page, lead magnet, launch, customer acquisition, conversion, retention, founder content, the numbers, LinkedIn posts and a Reels editor. Plus a setup step and the free Expertise Audit. Needs Claude Pro (about €20 a month) or higher.
   - [Portfolio Career Accelerator](https://www.madgrowth.io/portfolio-career-accelerator/): a 15-person program with Madalena to build a portfolio of businesses. Founding discount: €1,990 instead of €2,490, until 15 February 2027. Cohort 1 starts on 15 February 2027 and runs for 6 weeks, with one live 1-hour group session a week. 6 monthly instalments available. The Agent Stack (€499 on its own) is included. Applications for Cohort 1 are open.
-- [Grow your startup: Startup GTM advisory](https://www.madgrowth.io/startups/): weekly 1:1 go-to-market advisory for founders without a go-to-market leader, from 0 to €1M and beyond. €3,000 a month, 3-month minimum, five founders at a time. An alternative to hiring a fractional CMO. Starts with a free 20-minute call.
+- [Grow my startup: Startup GTM advisory](https://www.madgrowth.io/startups/): weekly 1:1 go-to-market advisory for founders without a go-to-market leader, from 0 to €1M and beyond. €3,000 a month, 3-month minimum, five founders at a time. An alternative to hiring a fractional CMO. Starts with a free 20-minute call.
 
 ## Free tools
 
@@ -640,7 +640,7 @@ You don't need to. First clients come from people who have already seen your wor
 
 URL: https://www.madgrowth.io/guides/go-to-market-strategy-early-stage-startup/
 
-Guide · Grow your startup
+Guide · Grow my startup
 Go-to-market strategy for an early-stage B2B startup
 Madalena Rugeroni · Founder of Madgrowth · ex-Google · Updated 15 December 2026 · 10 min read
 A go-to-market strategy for an early-stage B2B startup is five decisions: who you sell to first (your ICP ), what you're the best choice for (positioning), how you reach them (one main channel), what you charge, and how a deal gets closed (your sales motion). Make them in that order, write each one down on a page, and change them as evidence comes in.
@@ -1184,7 +1184,7 @@ Only if you trust the source. Anthropic warns that a skill can direct Claude to 
 
 URL: https://www.madgrowth.io/guides/how-to-get-first-b2b-customers/
 
-Guide · Grow your startup
+Guide · Grow my startup
 How to get your first 10 B2B customers
 Madalena Rugeroni · Founder of Madgrowth · ex-Google · Updated 15 December 2026 · 9 min read
 To get your first 10 B2B customers, build a list of 100 companies that match a narrow profile and have a reason to buy now, contact them personally as the founder, run discovery calls that focus on their problem rather than your product, and offer early customers a paid design-partner deal. Expect to talk to 40 to 60 companies to close 10.
@@ -1432,7 +1432,7 @@ Pick one recurring task, write its instructions, connect your tools and keep a h
 
 URL: https://www.madgrowth.io/guides/how-to-price-b2b-saas/
 
-Guide · Grow your startup
+Guide · Grow my startup
 How to price an early-stage B2B SaaS product
 Madalena Rugeroni · Founder of Madgrowth · ex-Google · Updated 15 December 2026 · 9 min read
 To price an early-stage B2B SaaS product, choose a value metric that grows as the customer gets more value (seats, usage or outcomes), set the price relative to what the customer's current alternative costs them, package it in two or three tiers, and test the price in real sales calls. Most early-stage founders charge too little, and raising prices later is harder than starting higher.
@@ -2121,7 +2121,7 @@ Ask the people you want to sell to how they solved the problem last time and wha
 
 URL: https://www.madgrowth.io/guides/when-to-hire-head-of-growth/
 
-Guide · Grow your startup
+Guide · Grow my startup
 When to hire your first head of growth (or go fractional first)
 Madalena Rugeroni · Founder of Madgrowth · ex-Google · Updated 15 December 2026 · 8 min read
 Hire your first full-time head of growth or marketing once you have a repeatable way of winning customers that needs scaling, usually somewhere between a few hundred thousand and €1M in ARR . Before that, when you still need to find what works, a fractional CMO or a go-to-market advisor is usually the better first step: cheaper, faster to start and focused on finding the motion rather than running one.
