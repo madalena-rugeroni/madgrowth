@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibe coding for beginners: your first app without code · Madgrowth</title>
+<meta name="claude:search" content="Content page from madgrowth.io: Vibe coding for beginners: what it is, which tools to use, and a step-by-step first build. How to describe what you want, fix what breaks and ship it safely.">
+<meta name="description" content="Vibe coding for beginners: what it is, which tools to use, and a step-by-step first build. How to describe what you want, fix what breaks and ship it safely.">
+<meta name="author" content="Madalena Rugeroni">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://www.madgrowth.io/guides/vibe-coding-for-beginners/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Madgrowth">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.madgrowth.io/guides/vibe-coding-for-beginners/">
+<meta property="og:title" content="Vibe coding for beginners: your first app without code">
+<meta property="og:description" content="Vibe coding for beginners: what it is, which tools to use, and a step-by-step first build. How to describe what you want, fix what breaks and ship it safely.">
+<meta property="og:image" content="https://www.madgrowth.io/assets/img/og/guides/vibe-coding-for-beginners.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vibe coding for beginners: your first app without code">
+<meta name="twitter:description" content="Vibe coding for beginners: what it is, which tools to use, and a step-by-step first build. How to describe what you want, fix what breaks and ship it safely.">
+<meta name="twitter:image" content="https://www.madgrowth.io/assets/img/og/guides/vibe-coding-for-beginners.jpg">
+<link rel="alternate" type="application/rss+xml" title="Madgrowth newsletter" href="https://www.madgrowth.io/newsletter/feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230a0a0a'/%3E%3Ctext x='50' y='70' font-size='58' font-family='Helvetica,Arial,sans-serif' font-weight='bold' fill='%23fff' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="../../assets/img/logo.png">
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+var mgConsent=null;try{mgConsent=localStorage.getItem("mg_consent");}catch(e){}
+gtag('consent','default',{analytics_storage:mgConsent==='granted'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+gtag('js',new Date());gtag('config','G-6H3NDWYBL8');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6H3NDWYBL8"></script>
+<script src="../../assets/js/config.js"></script>
+<script src="../../assets/js/main.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.madgrowth.io/#org", "name": "Madgrowth", "url": "https://www.madgrowth.io/", "logo": "https://www.madgrowth.io/assets/img/logo.png", "email": "madalena@madgrowth.io", "legalName": "Madalena Rugeroni, Unipessoal Lda", "vatID": "PT517207427", "address": {"@type": "PostalAddress", "addressLocality": "Lisbon", "addressCountry": "PT"}, "founder": {"@id": "https://www.madgrowth.io/#madalena"}, "sameAs": ["https://www.linkedin.com/company/madgrowth-io", "https://x.com/Madalenaruger"], "description": "Madgrowth helps people build and scale a portfolio of online businesses with AI, and gives startup founders go-to-market advisory from 0 to $1M.", "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Madgrowth offers", "itemListElement": [{"@type": "Offer", "name": "The Agent Stack", "url": "https://www.madgrowth.io/stack/", "price": "399", "priceCurrency": "EUR", "itemOffered": {"@type": "Product", "name": "The Agent Stack", "description": "17 AI agents for Claude that take you from a business idea to a launched, priced offer."}}, {"@type": "Offer", "name": "Zero to Product", "url": "https://www.madgrowth.io/ai-course/", "price": "997", "priceCurrency": "EUR", "availability": "https://schema.org/PreOrder", "itemOffered": {"@type": "Course", "name": "Zero to Product", "description": "A no-code AI course where you build a website, a dashboard, an internal tool, AI agents and a product with payments, starting from the foundations.", "provider": {"@id": "https://www.madgrowth.io/#org"}}}, {"@type": "Offer", "name": "Portfolio Career Accelerator", "url": "https://www.madgrowth.io/portfolio-career-accelerator/", "price": "1990", "priceCurrency": "EUR", "availability": "https://schema.org/PreOrder", "itemOffered": {"@type": "Service", "name": "Portfolio Career Accelerator", "description": "A 15-person program with Madalena Rugeroni to turn your experience into businesses you own."}}, {"@type": "Offer", "name": "Startup go-to-market advisory", "url": "https://www.madgrowth.io/startups/", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "3000", "priceCurrency": "EUR", "unitText": "month"}, "itemOffered": {"@type": "Service", "name": "Startup go-to-market advisory", "description": "Weekly 1:1 go-to-market advisory for founders without a go-to-market leader. Five founders at a time."}}]}}, {"@type": "Person", "@id": "https://www.madgrowth.io/#madalena", "name": "Madalena Rugeroni", "url": "https://www.madgrowth.io/about/", "image": "https://www.madgrowth.io/assets/madalena.jpg", "jobTitle": "Founder", "worksFor": {"@id": "https://www.madgrowth.io/#org"}, "description": "Madalena Rugeroni is an ex-Googler and startup growth advisor. She led growth at Bitpanda, Too Good To Go and Amplemarket, scaled startups from zero to $10M, and now advises founders on go-to-market and helps leaders in tech build a portfolio career of online businesses with AI. She runs Madgrowth, Mazo, Favorite People and The AI Lab, and is based in Lisbon.", "sameAs": ["https://www.linkedin.com/in/madalenarugeroni", "https://www.instagram.com/madalenarugeroni", "https://x.com/Madalenaruger", "https://www.crunchbase.com/person/madalena-rugeroni", "https://getmazo.com", "https://www.the-ai-lab.ai", "https://pwitech.medium.com/madalena-rugeroni-country-manager-at-too-good-to-go-9d58bfddda9a", "https://lidermagazine.sapo.pt/autor/madalena-rugeroni/", "https://eco.sapo.pt/especiais/madalena-rugeroni-quando-falava-da-too-good-to-go-havia-um-ceticismo-brutal/"], "knowsAbout": ["Go-to-market strategy", "Positioning", "Pricing", "Offer design", "Portfolio careers", "Fractional leadership", "AI for business", "Startup growth", "B2B SaaS"], "alumniOf": [{"@type": "Organization", "name": "Google"}, {"@type": "Organization", "name": "Too Good To Go"}, {"@type": "Organization", "name": "Bitpanda"}, {"@type": "Organization", "name": "Amplemarket"}], "homeLocation": {"@type": "Place", "name": "Lisbon, Portugal"}}, {"@type": "WebSite", "@id": "https://www.madgrowth.io/#website", "url": "https://www.madgrowth.io/", "name": "Madgrowth", "publisher": {"@id": "https://www.madgrowth.io/#org"}, "inLanguage": "en"}, {"@type": "WebPage", "@id": "https://www.madgrowth.io/guides/vibe-coding-for-beginners/#webpage", "url": "https://www.madgrowth.io/guides/vibe-coding-for-beginners/", "name": "Vibe coding for beginners: your first app without code · Madgrowth", "description": "Vibe coding for beginners: what it is, which tools to use, and a step-by-step first build. How to describe what you want, fix what breaks and ship it safely.", "isPartOf": {"@id": "https://www.madgrowth.io/#website"}, "about": {"@id": "https://www.madgrowth.io/#org"}, "inLanguage": "en", "primaryImageOfPage": "https://www.madgrowth.io/assets/img/og/guides/vibe-coding-for-beginners.jpg"}, {"@type": "Article", "@id": "https://www.madgrowth.io/guides/vibe-coding-for-beginners/#article", "headline": "Vibe coding for beginners: build your first app without code", "description": "Vibe coding for beginners: what it is, which tools to use, and a step-by-step first build. How to describe what you want, fix what breaks and ship it safely.", "url": "https://www.madgrowth.io/guides/vibe-coding-for-beginners/", "mainEntityOfPage": "https://www.madgrowth.io/guides/vibe-coding-for-beginners/", "image": "https://www.madgrowth.io/assets/img/og/guides/vibe-coding-for-beginners.jpg", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "inLanguage": "en", "author": {"@id": "https://www.madgrowth.io/#madalena"}, "publisher": {"@id": "https://www.madgrowth.io/#org"}, "isPartOf": {"@id": "https://www.madgrowth.io/#website"}, "keywords": "vibe coding, vibe coding for beginners, how to vibe code, build an app without code, ai app builder, no code app with ai", "wordCount": 969, "about": "Learn AI"}, {"@type": "FAQPage", "@id": "https://www.madgrowth.io/guides/vibe-coding-for-beginners/#faq", "mainEntity": [{"@type": "Question", "name": "What does vibe coding mean?", "acceptedAnswer": {"@type": "Answer", "text": "Vibe coding means building software by describing what you want to an AI in plain language and letting it write the code. You review the result and ask for changes instead of programming yourself. Andrej Karpathy coined the term in 2025."}}, {"@type": "Question", "name": "Can a complete beginner vibe code?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Browser-based AI app builders and AI assistants that build pages need no setup. A beginner can build a simple working tool in an afternoon if the brief is clear and they change one thing at a time."}}, {"@type": "Question", "name": "What is the best vibe coding tool for beginners?", "acceptedAnswer": {"@type": "Answer", "text": "A browser-based AI app builder or an AI assistant like Claude is easiest for a first project, because hosting and setup are handled for you. Coding agents such as Claude Code or Cursor give more control once you need a database, payments or your own domain."}}, {"@type": "Question", "name": "Is vibe coding safe for apps with customer data?", "acceptedAnswer": {"@type": "Answer", "text": "Not without a review. Vibe-coded apps can expose data or secret keys. Have a technical person check anything that stores personal data or takes payments before real users rely on it."}}, {"@type": "Question", "name": "Can I make money with vibe coding?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, by building small tools, micro SaaS products or internal tools for clients. The code is the easy part now. Choosing a buyer who pays and reaching them decides whether it makes money."}}]}, {"@type": "BreadcrumbList", "@id": "https://www.madgrowth.io/guides/vibe-coding-for-beginners/#breadcrumbs", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Madgrowth", "item": "https://www.madgrowth.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.madgrowth.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "Vibe coding for beginners", "item": "https://www.madgrowth.io/guides/vibe-coding-for-beginners/"}]}]}</script>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="hd"><div class="w">
+  <a class="logo" href="../../">madgrowth<sup>©</sup></a>
+  <nav id="mnav" aria-label="Main"><a class="ul" href="../../ai-course/">Learn AI</a><a class="ul" href="../../portfolio-career/">Build a portfolio career</a><a class="ul" href="../../startups/">Grow your startup</a><a class="ul" href="../../newsletter/">Newsletter</a><a class="btn acc mcta" href="../../diagnostic/" data-event="diagnostic_cta_click">Free diagnostic<i>→</i></a></nav>
+  <a class="cta ul" href="../../diagnostic/" data-event="diagnostic_cta_click">Free diagnostic →</a>
+  <button class="mbtn" type="button" aria-expanded="false" aria-controls="mnav"><span>Menu</span><i aria-hidden="true"></i></button>
+</div></header>
+<main>
+<div class="lg">
+  <div class="wrap article-hero">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Madgrowth</a> / <a href="../../guides/">Guides</a> / <span>Vibe coding for beginners</span></nav>
+    <span class="eyebrow">Guide · Learn AI</span>
+    <h1>Vibe coding for beginners: build your first app without code</h1>
+    <div class="byline">
+      <img src="../../assets/img/madalena.jpg" alt="Madalena Rugeroni" width="40" height="40">
+      <span><strong><a href="../../about/">Madalena Rugeroni</a></strong> · Founder of Madgrowth · ex-Google · Updated <time datetime="2026-12-15">15 December 2026</time> · 9 min read</span>
+    </div>
+  </div>
+
+  <article class="wrap article">
+    <div class="prose">
+<p><a class="gl" href="../../glossary/vibe-coding/">Vibe coding</a> is building software by describing what you want to an AI in plain language, then reviewing and correcting what it builds, without writing the code yourself. For a beginner, the best first project is a small tool you'd use this week: a page, a calculator or a simple tracker. Describe it, test it, fix one thing at a time, then publish.</p>
+
+<div class="tldr"><span class="eyebrow">The short answer</span><ul>
+<li>Start with a browser-based <a class="gl" href="../../glossary/ai-app-builder/">AI app builder</a> for your first build, and move to Claude Code or Cursor when you want more control.</li>
+<li>Write a one-paragraph brief before you start: who it's for, what they do with it, what they see.</li>
+<li>Build the smallest working version first. Add one feature per message.</li>
+<li>When something breaks, describe what you expected and what happened instead. Don't say "fix it".</li>
+<li>Never put passwords, API keys or customer data into a public app until someone technical has checked it.</li>
+</ul></div>
+
+<h2>What is vibe coding, exactly?</h2>
+<p>The term was coined by Andrej Karpathy in early 2025 to describe programming where you mostly talk to the AI and accept its code without reading every line. In practice, for non-technical builders, it means you're the product manager and the AI is the engineer.</p>
+<p>You decide what gets built and whether it works. The AI writes, runs and changes the code. Your job is judgement: is this what the user needs, does it work, is it safe to put in front of people?</p>
+<p>That's how I built Mazo, my <a class="gl" href="../../glossary/go-to-market/">go-to-market</a> advisor for startups, without being able to code. It's also why I think the people best placed to vibe code are experienced operators: they know exactly what the product needs to do.</p>
+
+<h2>Which vibe coding tool should a beginner use?</h2>
+<p>Pick based on what you're building and how much you want to see under the hood. Tools change fast, so treat this as categories rather than a ranking.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Type of tool</th><th>Examples</th><th>Best for</th></tr></thead>
+<tbody>
+<tr><td>Browser app builders</td><td>Lovable, Bolt, Replit, v0</td><td>A first project. Everything runs in the browser, with hosting included.</td></tr>
+<tr><td>AI assistants that build pages</td><td>Claude artifacts, ChatGPT canvas</td><td>Single-page tools, calculators, prototypes you share by link.</td></tr>
+<tr><td>Coding agents</td><td><a class="gl" href="../../glossary/claude-code/">Claude Code</a>, Cursor, Codex</td><td>Real products with a database, payments and your own domain.</td></tr>
+</tbody>
+</table></div>
+<p>My advice: do your first build in a browser builder or in Claude, so nothing about setup gets in your way. Move to a coding agent once you hit a limit, usually when you need user accounts, payments or a custom domain.</p>
+
+<h2>How do you build your first app, step by step?</h2>
+<h3>1. Write the brief before you open the tool</h3>
+<p>Spend ten minutes writing one paragraph. Who uses it, what problem they have, what they do on the screen, and what they get at the end. Example:</p>
+<pre><code>A pricing calculator for freelance consultants.
+They enter their target yearly income, weeks off and
+billable days per week. It shows the day rate they need,
+plus a monthly retainer at 2 and 4 days a month.
+Clean, one page, works on a phone.</code></pre>
+<p>This one paragraph does most of the work. Vague briefs produce generic apps.</p>
+
+<h3>2. Ask for the smallest working version</h3>
+<p>Paste the brief and add: "Build the simplest version that works. No login, no extras." Then use it. Click everything. Try silly inputs, like zero or a negative number.</p>
+
+<h3>3. Change one thing per message</h3>
+<p>The most common beginner mistake is sending a list of ten changes. The AI fixes six, breaks two, and you can't tell which change caused what. One change, check it, next change.</p>
+
+<h3>4. Describe bugs precisely</h3>
+<p>"It doesn't work" gives the AI nothing. Say what you did, what you expected and what happened: "When I enter 0 weeks off, the <a class="gl" href="../../glossary/day-rate/">day rate</a> shows NaN. It should show the rate for 52 working weeks." If you see an error message, paste it in full.</p>
+
+<h3>5. Make it look like yours</h3>
+<p>Once it works, give it a style: your colours, a font, a reference site you like. Describing a look in words works, and a screenshot of something you like works better.</p>
+
+<h3>6. Publish it</h3>
+<p>Browser builders and Claude artifacts give you a link in one click. Send it to five people who'd actually use it and watch them try it. Their confusion is your next feature list.</p>
+
+<h2>What should you build first?</h2>
+<p>Build something you'll use yourself, small enough to finish in an afternoon. Good first projects:</p>
+<ul>
+<li>A <a class="gl" href="../../glossary/landing-page/">landing page</a> for an idea, with an email signup.</li>
+<li>A calculator you currently do in a spreadsheet.</li>
+<li>A tracker for something you count every week.</li>
+<li>A <a class="gl" href="../../glossary/lead-magnet/">lead magnet</a>: a quiz or a diagnostic that gives a result.</li>
+</ul>
+<p>Leave apps with logins, payments and lots of users for your third or fourth project.</p>
+
+<h2>What are the risks of vibe coding?</h2>
+<p>Vibe-coded apps work on the surface and can hide problems underneath. The ones that matter:</p>
+<ul>
+<li><strong>Security.</strong> An app might expose data, keys or admin functions. Never put secret keys in the page itself, and get a technical person to review anything that stores customer data or takes payments.</li>
+<li><strong>Data loss.</strong> Ask the AI where the data is stored and how it's backed up. If the answer is "in the browser", it's gone when the user clears their cache.</li>
+<li><strong>Getting stuck.</strong> After many changes, the AI can go in circles. When that happens, ask it to explain the current structure, then start a fresh conversation with that summary.</li>
+</ul>
+
+<h2>Can you build a real business with vibe coding?</h2>
+<p>Yes, at small scale. A <a class="gl" href="../../glossary/micro-saas/">micro SaaS</a>, a paid tool or a set of internal tools for clients can all be built this way. I'd still bring in an engineer for a review before you handle sensitive data, and the skills that decide success are the same as ever: picking a buyer who pays, and reaching them. My guide on <a href="../../guides/how-to-build-a-micro-saas/">building a micro SaaS</a> covers that side.</p>
+
+<div class="article-cta">
+<h2>Build five real things, with guidance</h2>
+<p><a href="../../ai-course/">Zero to Product</a> takes you from your first page to a product with payments, with no code. Each module ends with something working.</p>
+<a class="btn btn-primary" href="../../ai-course/">See the course →</a>
+</div>
+
+      <h2>Questions people ask</h2>
+      <div class="faq-list">
+        <details>
+          <summary>What does vibe coding mean?</summary>
+          <p><a class="gl" href="../../glossary/vibe-coding/">Vibe coding</a> means building software by describing what you want to an AI in plain language and letting it write the code. You review the result and ask for changes instead of programming yourself. Andrej Karpathy coined the term in 2025.</p>
+        </details>
+        <details>
+          <summary>Can a complete beginner vibe code?</summary>
+          <p>Yes. Browser-based <a class="gl" href="../../glossary/ai-app-builder/">AI app builders</a> and AI assistants that build pages need no setup. A beginner can build a simple working tool in an afternoon if the brief is clear and they change one thing at a time.</p>
+        </details>
+        <details>
+          <summary>What is the best vibe coding tool for beginners?</summary>
+          <p>A browser-based AI app builder or an AI assistant like Claude is easiest for a first project, because hosting and setup are handled for you. Coding agents such as Claude Code or Cursor give more control once you need a database, payments or your own domain.</p>
+        </details>
+        <details>
+          <summary>Is vibe coding safe for apps with customer data?</summary>
+          <p>Not without a review. Vibe-coded apps can expose data or secret keys. Have a technical person check anything that stores personal data or takes payments before real users rely on it.</p>
+        </details>
+        <details>
+          <summary>Can I make money with vibe coding?</summary>
+          <p>Yes, by building small tools, <a class="gl" href="../../glossary/micro-saas/">micro SaaS</a> products or internal tools for clients. The code is the easy part now. Choosing a buyer who pays and reaching them decides whether it makes money.</p>
+        </details>
+      </div>
+      <h2>Related guides</h2>
+      <div class="link-cards"><a class="link-card" href="../../guides/how-to-learn-ai-non-technical/"><h3>How to learn AI as a non-technical professional (a 30-day plan)</h3><p>A 30-day plan to learn AI without code: start with your own work, then build a page, a tool and an agent.</p></a><a class="link-card" href="../../guides/how-to-build-an-ai-agent-without-code/"><h3>How to build an AI agent without code</h3><p>Pick one recurring task, write its instructions, connect your tools and keep a human check. Three no-code routes compared.</p></a></div>
+    </div>
+  </article>
+</div>
+</main>
+<footer class="ft">
+  <div class="w">
+    <div class="cta" id="waitlist">
+      <span class="m">(Next step)</span>
+      <h2>Get the next issue <em>on Thursday.</em></h2>
+      <div class="acts"><form class="sub" data-kit="7572611" action="https://app.kit.com/forms/7572611/subscriptions" method="post"><label class="m" for="emf">Email address</label><div class="row"><input id="emf" type="email" name="email_address" required placeholder="you@company.com" autocomplete="email"><button class="btn acc" type="submit">Send me Thursday's issue<i>→</i></button></div><p class="m ok" hidden>You're in. Check your inbox for the welcome email (it sometimes lands in Promotions).</p><p class="m err" hidden>That didn't go through. Try again, or email madalena@madgrowth.io.</p></form></div>
+    </div>
+    <div class="cols">
+      <div><span class="m">Learn</span><a href="../../ai-course/">Zero to Product (AI course)</a><a href="https://www.the-ai-lab.ai" target="_blank" rel="noopener">The AI Lab, for companies</a><span class="m" style="margin-top:18px">Build</span><a href="../../portfolio-career/">Portfolio career</a><a href="../../stack/">The Agent Stack</a><a href="../../portfolio-career-accelerator/">Portfolio Career Accelerator</a><span class="m" style="margin-top:18px">Grow</span><a href="../../startups/">Startup advisory</a></div>
+      <div><span class="m">Free</span><a href="../../free-tools/">All free tools</a><a href="../../diagnostic/">Builder Diagnostic</a><a href="../../archetypes/">Builder Archetypes</a><a href="../../claude-skills/">Claude skills</a><a href="../../glossary/">Glossary</a></div>
+      <div><span class="m">Read</span><a href="../../guides/">Guides</a><a href="../../newsletter/">Newsletter</a><a href="../../newsletter/#archive">All issues</a></div>
+      <div><span class="m">Company</span><a href="https://www.linkedin.com/in/madalenarugeroni">LinkedIn</a><a href="https://www.instagram.com/madalenarugeroni">Instagram</a><a href="https://x.com/Madalenaruger">X</a><a href="mailto:madalena@madgrowth.io">Email</a></div>
+    </div>
+    <div class="cols" style="padding-block:20px"><span class="m">© <span id="yr">2026</span> Madgrowth</span><span class="m">Lisbon, Portugal</span><a class="m" href="../../privacy/">Privacy</a><a class="m" href="../../terms/">Terms</a></div>
+    <div class="wm" aria-hidden="true">madgrowth</div>
+  </div>
+</footer>
+<div class="bar"><span>Free · 3 minutes</span><a href="../../diagnostic/" data-event="diagnostic_cta_click">Find your business</a></div>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

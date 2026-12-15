@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to build an AI agent without code (step by step) · Madgrowth</title>
+<meta name="claude:search" content="Content page from madgrowth.io: Build an AI agent without code: choose one recurring task, write its instructions, connect your tools and add a human check. Three no-code routes compared.">
+<meta name="description" content="Build an AI agent without code: choose one recurring task, write its instructions, connect your tools and add a human check. Three no-code routes compared.">
+<meta name="author" content="Madalena Rugeroni">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://www.madgrowth.io/guides/how-to-build-an-ai-agent-without-code/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Madgrowth">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.madgrowth.io/guides/how-to-build-an-ai-agent-without-code/">
+<meta property="og:title" content="How to build an AI agent without code (step by step)">
+<meta property="og:description" content="Build an AI agent without code: choose one recurring task, write its instructions, connect your tools and add a human check. Three no-code routes compared.">
+<meta property="og:image" content="https://www.madgrowth.io/assets/img/og/guides/how-to-build-an-ai-agent-without-code.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to build an AI agent without code (step by step)">
+<meta name="twitter:description" content="Build an AI agent without code: choose one recurring task, write its instructions, connect your tools and add a human check. Three no-code routes compared.">
+<meta name="twitter:image" content="https://www.madgrowth.io/assets/img/og/guides/how-to-build-an-ai-agent-without-code.jpg">
+<link rel="alternate" type="application/rss+xml" title="Madgrowth newsletter" href="https://www.madgrowth.io/newsletter/feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230a0a0a'/%3E%3Ctext x='50' y='70' font-size='58' font-family='Helvetica,Arial,sans-serif' font-weight='bold' fill='%23fff' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="../../assets/img/logo.png">
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+var mgConsent=null;try{mgConsent=localStorage.getItem("mg_consent");}catch(e){}
+gtag('consent','default',{analytics_storage:mgConsent==='granted'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+gtag('js',new Date());gtag('config','G-6H3NDWYBL8');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6H3NDWYBL8"></script>
+<script src="../../assets/js/config.js"></script>
+<script src="../../assets/js/main.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.madgrowth.io/#org", "name": "Madgrowth", "url": "https://www.madgrowth.io/", "logo": "https://www.madgrowth.io/assets/img/logo.png", "email": "madalena@madgrowth.io", "legalName": "Madalena Rugeroni, Unipessoal Lda", "vatID": "PT517207427", "address": {"@type": "PostalAddress", "addressLocality": "Lisbon", "addressCountry": "PT"}, "founder": {"@id": "https://www.madgrowth.io/#madalena"}, "sameAs": ["https://www.linkedin.com/company/madgrowth-io", "https://x.com/Madalenaruger"], "description": "Madgrowth helps people build and scale a portfolio of online businesses with AI, and gives startup founders go-to-market advisory from 0 to $1M.", "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Madgrowth offers", "itemListElement": [{"@type": "Offer", "name": "The Agent Stack", "url": "https://www.madgrowth.io/stack/", "price": "399", "priceCurrency": "EUR", "itemOffered": {"@type": "Product", "name": "The Agent Stack", "description": "17 AI agents for Claude that take you from a business idea to a launched, priced offer."}}, {"@type": "Offer", "name": "Zero to Product", "url": "https://www.madgrowth.io/ai-course/", "price": "997", "priceCurrency": "EUR", "availability": "https://schema.org/PreOrder", "itemOffered": {"@type": "Course", "name": "Zero to Product", "description": "A no-code AI course where you build a website, a dashboard, an internal tool, AI agents and a product with payments, starting from the foundations.", "provider": {"@id": "https://www.madgrowth.io/#org"}}}, {"@type": "Offer", "name": "Portfolio Career Accelerator", "url": "https://www.madgrowth.io/portfolio-career-accelerator/", "price": "1990", "priceCurrency": "EUR", "availability": "https://schema.org/PreOrder", "itemOffered": {"@type": "Service", "name": "Portfolio Career Accelerator", "description": "A 15-person program with Madalena Rugeroni to turn your experience into businesses you own."}}, {"@type": "Offer", "name": "Startup go-to-market advisory", "url": "https://www.madgrowth.io/startups/", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "3000", "priceCurrency": "EUR", "unitText": "month"}, "itemOffered": {"@type": "Service", "name": "Startup go-to-market advisory", "description": "Weekly 1:1 go-to-market advisory for founders without a go-to-market leader. Five founders at a time."}}]}}, {"@type": "Person", "@id": "https://www.madgrowth.io/#madalena", "name": "Madalena Rugeroni", "url": "https://www.madgrowth.io/about/", "image": "https://www.madgrowth.io/assets/madalena.jpg", "jobTitle": "Founder", "worksFor": {"@id": "https://www.madgrowth.io/#org"}, "description": "Madalena Rugeroni is an ex-Googler and startup growth advisor. She led growth at Bitpanda, Too Good To Go and Amplemarket, scaled startups from zero to $10M, and now advises founders on go-to-market and helps leaders in tech build a portfolio career of online businesses with AI. She runs Madgrowth, Mazo, Favorite People and The AI Lab, and is based in Lisbon.", "sameAs": ["https://www.linkedin.com/in/madalenarugeroni", "https://www.instagram.com/madalenarugeroni", "https://x.com/Madalenaruger", "https://www.crunchbase.com/person/madalena-rugeroni", "https://getmazo.com", "https://www.the-ai-lab.ai", "https://pwitech.medium.com/madalena-rugeroni-country-manager-at-too-good-to-go-9d58bfddda9a", "https://lidermagazine.sapo.pt/autor/madalena-rugeroni/", "https://eco.sapo.pt/especiais/madalena-rugeroni-quando-falava-da-too-good-to-go-havia-um-ceticismo-brutal/"], "knowsAbout": ["Go-to-market strategy", "Positioning", "Pricing", "Offer design", "Portfolio careers", "Fractional leadership", "AI for business", "Startup growth", "B2B SaaS"], "alumniOf": [{"@type": "Organization", "name": "Google"}, {"@type": "Organization", "name": "Too Good To Go"}, {"@type": "Organization", "name": "Bitpanda"}, {"@type": "Organization", "name": "Amplemarket"}], "homeLocation": {"@type": "Place", "name": "Lisbon, Portugal"}}, {"@type": "WebSite", "@id": "https://www.madgrowth.io/#website", "url": "https://www.madgrowth.io/", "name": "Madgrowth", "publisher": {"@id": "https://www.madgrowth.io/#org"}, "inLanguage": "en"}, {"@type": "WebPage", "@id": "https://www.madgrowth.io/guides/how-to-build-an-ai-agent-without-code/#webpage", "url": "https://www.madgrowth.io/guides/how-to-build-an-ai-agent-without-code/", "name": "How to build an AI agent without code (step by step) · Madgrowth", "description": "Build an AI agent without code: choose one recurring task, write its instructions, connect your tools and add a human check. Three no-code routes compared.", "isPartOf": {"@id": "https://www.madgrowth.io/#website"}, "about": {"@id": "https://www.madgrowth.io/#org"}, "inLanguage": "en", "primaryImageOfPage": "https://www.madgrowth.io/assets/img/og/guides/how-to-build-an-ai-agent-without-code.jpg"}, {"@type": "Article", "@id": "https://www.madgrowth.io/guides/how-to-build-an-ai-agent-without-code/#article", "headline": "How to build an AI agent without code", "description": "Build an AI agent without code: choose one recurring task, write its instructions, connect your tools and add a human check. Three no-code routes compared.", "url": "https://www.madgrowth.io/guides/how-to-build-an-ai-agent-without-code/", "mainEntityOfPage": "https://www.madgrowth.io/guides/how-to-build-an-ai-agent-without-code/", "image": "https://www.madgrowth.io/assets/img/og/guides/how-to-build-an-ai-agent-without-code.jpg", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "inLanguage": "en", "author": {"@id": "https://www.madgrowth.io/#madalena"}, "publisher": {"@id": "https://www.madgrowth.io/#org"}, "isPartOf": {"@id": "https://www.madgrowth.io/#website"}, "keywords": "how to build an ai agent, build ai agent without code, no code ai agent, ai agents for business, ai workflow automation", "wordCount": 817, "about": "Learn AI"}, {"@type": "FAQPage", "@id": "https://www.madgrowth.io/guides/how-to-build-an-ai-agent-without-code/#faq", "mainEntity": [{"@type": "Question", "name": "Can I build an AI agent without coding?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can build one inside an AI assistant using saved instructions (Claude skills or custom GPTs) and connectors to your tools, or with automation platforms like Make, Zapier or n8n that include AI steps."}}, {"@type": "Question", "name": "What is the easiest AI agent to build first?", "acceptedAnswer": {"@type": "Answer", "text": "A research or summary task you do weekly, such as preparing a brief before each sales call or summarising last week's numbers. It's frequent, easy to check and low risk if it gets something wrong."}}, {"@type": "Question", "name": "What is the difference between an AI agent and an automation?", "acceptedAnswer": {"@type": "Answer", "text": "An automation runs fixed steps when something happens. An agent decides which steps to take toward a goal and which tools to use. Many practical agents are automations with one AI step."}}, {"@type": "Question", "name": "Are AI agents safe to use for business?", "acceptedAnswer": {"@type": "Answer", "text": "They are when you limit their permissions to what the task needs and keep a human approval step before anything is sent, published or paid. Start with read-only access and drafts."}}]}, {"@type": "BreadcrumbList", "@id": "https://www.madgrowth.io/guides/how-to-build-an-ai-agent-without-code/#breadcrumbs", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Madgrowth", "item": "https://www.madgrowth.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.madgrowth.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to build an AI agent without code", "item": "https://www.madgrowth.io/guides/how-to-build-an-ai-agent-without-code/"}]}]}</script>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="hd"><div class="w">
+  <a class="logo" href="../../">madgrowth<sup>©</sup></a>
+  <nav id="mnav" aria-label="Main"><a class="ul" href="../../ai-course/">Learn AI</a><a class="ul" href="../../portfolio-career/">Build a portfolio career</a><a class="ul" href="../../startups/">Grow your startup</a><a class="ul" href="../../newsletter/">Newsletter</a><a class="btn acc mcta" href="../../diagnostic/" data-event="diagnostic_cta_click">Free diagnostic<i>→</i></a></nav>
+  <a class="cta ul" href="../../diagnostic/" data-event="diagnostic_cta_click">Free diagnostic →</a>
+  <button class="mbtn" type="button" aria-expanded="false" aria-controls="mnav"><span>Menu</span><i aria-hidden="true"></i></button>
+</div></header>
+<main>
+<div class="lg">
+  <div class="wrap article-hero">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Madgrowth</a> / <a href="../../guides/">Guides</a> / <span>How to build an AI agent without code</span></nav>
+    <span class="eyebrow">Guide · Learn AI</span>
+    <h1>How to build an AI agent without code</h1>
+    <div class="byline">
+      <img src="../../assets/img/madalena.jpg" alt="Madalena Rugeroni" width="40" height="40">
+      <span><strong><a href="../../about/">Madalena Rugeroni</a></strong> · Founder of Madgrowth · ex-Google · Updated <time datetime="2026-12-15">15 December 2026</time> · 8 min read</span>
+    </div>
+  </div>
+
+  <article class="wrap article">
+    <div class="prose">
+<p>To build an <a class="gl" href="../../glossary/ai-agent/">AI agent</a> without code, pick one recurring task, write the instructions you'd give a new hire for it, give the AI access to the tools that task needs, and decide where a human checks the result. You can do this inside an AI assistant with skills and connectors, or in an automation tool like Make, Zapier or n8n.</p>
+
+<div class="tldr"><span class="eyebrow">The short answer</span><ul>
+<li>An agent is AI that takes several steps toward a goal on its own: it reads, decides, uses tools and reports back.</li>
+<li>Start with a task that's frequent, boring and easy to check, like prospect research before a call or a weekly report.</li>
+<li>Write the agent's instructions as a brief: goal, inputs, steps, output format and when to stop and ask.</li>
+<li>Three no-code routes: an assistant with skills and connectors, an automation platform with an AI step, or a builder for custom agents.</li>
+<li>Keep a human approval step before anything is sent, published or paid.</li>
+</ul></div>
+
+<h2>What's the difference between an AI agent, an automation and a chatbot?</h2>
+<p>They're often mixed up, and the difference decides what you build.</p>
+<div class="table-scroll"><table>
+<thead><tr><th></th><th>What it does</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td>Chatbot</td><td>Answers when you ask.</td><td>You paste a document and ask for a summary.</td></tr>
+<tr><td><a class="gl" href="../../glossary/ai-workflow-automation/">Automation</a></td><td>Runs fixed steps when something happens.</td><td>New form signup → add to <a class="gl" href="../../glossary/crm/">CRM</a> → send email.</td></tr>
+<tr><td>Agent</td><td>Decides its own steps toward a goal, using tools.</td><td>"Prepare me for tomorrow's calls": it checks the calendar, researches each company and writes a brief.</td></tr>
+</tbody>
+</table></div>
+<p>Many useful "agents" are really automations with one AI step in the middle. That's fine. Use the simplest thing that does the job.</p>
+
+<h2>Which task should your first agent do?</h2>
+<p>Pick a task that scores well on four tests:</p>
+<ol>
+<li><strong>Frequent.</strong> At least weekly, so the setup pays back.</li>
+<li><strong>Repetitive.</strong> The same shape every time, even if the details change.</li>
+<li><strong>Easy to check.</strong> You can tell in a minute whether the output is good.</li>
+<li><strong>Low risk.</strong> A mistake costs you a redo, not a client.</li>
+</ol>
+<p>Good first agents: research on a prospect before a call, a Monday summary of last week's numbers, first-pass replies to common emails as drafts, turning a call transcript into notes and follow-ups.</p>
+
+<h2>How do you build it, step by step?</h2>
+<h3>1. Write the job description</h3>
+<p>Write what you'd tell a capable assistant on their first day:</p>
+<pre><code>Goal: Before each sales call, prepare a one-page brief.
+Inputs: Calendar event (company, attendee names).
+Steps:
+1. Find the company's website and what it sells.
+2. Find each attendee's role and recent posts.
+3. Note any recent news: funding, hires, launches.
+Output: Company in 2 lines, people, 3 likely priorities,
+3 questions to ask. Under 300 words.
+Stop and ask if: you can't confirm which company it is.</code></pre>
+<p>The "stop and ask" line is what separates a useful agent from one that confidently researches the wrong company.</p>
+
+<h3>2. Run it by hand first</h3>
+<p>Paste the instructions into your AI assistant and run them on three real examples. Fix the instructions until all three outputs are good enough to use. Only then automate it. Automating a bad process just produces bad output faster.</p>
+
+<h3>3. Choose your route</h3>
+<div class="table-scroll"><table>
+<thead><tr><th>Route</th><th>Tools</th><th>Best when</th></tr></thead>
+<tbody>
+<tr><td>Assistant with skills and connectors</td><td>Claude (skills, connectors), ChatGPT (<a class="gl" href="../../glossary/custom-gpt/">custom GPTs</a>)</td><td>You start the task yourself and want it done well every time.</td></tr>
+<tr><td>Automation platform with an AI step</td><td>Make, Zapier, n8n</td><td>The task should run on its own when something happens, such as a new lead or a new day.</td></tr>
+<tr><td>Agent builders</td><td>The agent features of the platforms above, and dedicated builders</td><td>The agent needs to decide between many tools and paths.</td></tr>
+</tbody>
+</table></div>
+<p>For a first agent, I'd use the first route. Save the instructions as a <a href="../../guides/how-to-create-a-claude-skill/">Claude skill</a> and connect the tools it needs through connectors, which use the <a class="gl" href="../../glossary/model-context-protocol/">Model Context Protocol</a> under the hood. You run it with one sentence, and it uses the same method every time.</p>
+
+<h3>4. Connect the tools</h3>
+<p>Give the agent access only to what the task needs. Read access to your calendar and the web is enough for call briefs. It doesn't need to send email. Every permission you add is something that can go wrong.</p>
+
+<h3>5. Add the human check</h3>
+<p>Decide where you review before anything leaves your hands. Drafts, not sent emails. A list of proposed changes, not edits to the CRM. You can loosen this later once the agent has a track record.</p>
+
+<h3>6. Measure it</h3>
+<p>After two weeks, count how often you used the output without changes, with small edits, or not at all. If more than a third are "not at all", the instructions or the task choice is wrong.</p>
+
+<h2>What are the common mistakes?</h2>
+<ul>
+<li><strong>Starting with a big, fuzzy goal.</strong> "Run my marketing" fails. "Draft three LinkedIn posts from this week's call notes" works.</li>
+<li><strong>Too many permissions.</strong> An agent that can send, delete and pay is an agent that will one day do the wrong one.</li>
+<li><strong>No stopping rule.</strong> Without "stop and ask if…", agents fill gaps with guesses.</li>
+<li><strong>Forgetting <a class="gl" href="../../glossary/ai-hallucination/">hallucinations</a>.</strong> Ask for sources on anything factual, and check the ones that matter.</li>
+</ul>
+
+<div class="article-cta">
+<h2>Use ready-made agents for your business</h2>
+<p><a href="../../stack/">The Agent Stack</a> is 17 AI agents that install in Claude and take you from a business idea to a launched, priced offer. Or learn to build your own in <a href="../../ai-course/">Zero to Product</a>.</p>
+<a class="btn btn-primary" href="../../stack/">See The Agent Stack →</a>
+</div>
+
+      <h2>Questions people ask</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Can I build an AI agent without coding?</summary>
+          <p>Yes. You can build one inside an AI assistant using saved instructions (<a class="gl" href="../../glossary/claude-skill/">Claude skills</a> or custom GPTs) and connectors to your tools, or with automation platforms like Make, Zapier or n8n that include AI steps.</p>
+        </details>
+        <details>
+          <summary>What is the easiest AI agent to build first?</summary>
+          <p>A research or summary task you do weekly, such as preparing a brief before each sales call or summarising last week&#x27;s numbers. It&#x27;s frequent, easy to check and low risk if it gets something wrong.</p>
+        </details>
+        <details>
+          <summary>What is the difference between an AI agent and an automation?</summary>
+          <p>An automation runs fixed steps when something happens. An agent decides which steps to take toward a goal and which tools to use. Many practical agents are automations with one AI step.</p>
+        </details>
+        <details>
+          <summary>Are AI agents safe to use for business?</summary>
+          <p>They are when you limit their permissions to what the task needs and keep a human approval step before anything is sent, published or paid. Start with read-only access and drafts.</p>
+        </details>
+      </div>
+      <h2>Related guides</h2>
+      <div class="link-cards"><a class="link-card" href="../../guides/how-to-learn-ai-non-technical/"><h3>How to learn AI as a non-technical professional (a 30-day plan)</h3><p>A 30-day plan to learn AI without code: start with your own work, then build a page, a tool and an agent.</p></a><a class="link-card" href="../../guides/vibe-coding-for-beginners/"><h3>Vibe coding for beginners: build your first app without code</h3><p>What vibe coding is, which tools to use, and a step-by-step first build without writing code.</p></a></div>
+    </div>
+  </article>
+</div>
+</main>
+<footer class="ft">
+  <div class="w">
+    <div class="cta" id="waitlist">
+      <span class="m">(Next step)</span>
+      <h2>Get the next issue <em>on Thursday.</em></h2>
+      <div class="acts"><form class="sub" data-kit="7572611" action="https://app.kit.com/forms/7572611/subscriptions" method="post"><label class="m" for="emf">Email address</label><div class="row"><input id="emf" type="email" name="email_address" required placeholder="you@company.com" autocomplete="email"><button class="btn acc" type="submit">Send me Thursday's issue<i>→</i></button></div><p class="m ok" hidden>You're in. Check your inbox for the welcome email (it sometimes lands in Promotions).</p><p class="m err" hidden>That didn't go through. Try again, or email madalena@madgrowth.io.</p></form></div>
+    </div>
+    <div class="cols">
+      <div><span class="m">Learn</span><a href="../../ai-course/">Zero to Product (AI course)</a><a href="https://www.the-ai-lab.ai" target="_blank" rel="noopener">The AI Lab, for companies</a><span class="m" style="margin-top:18px">Build</span><a href="../../portfolio-career/">Portfolio career</a><a href="../../stack/">The Agent Stack</a><a href="../../portfolio-career-accelerator/">Portfolio Career Accelerator</a><span class="m" style="margin-top:18px">Grow</span><a href="../../startups/">Startup advisory</a></div>
+      <div><span class="m">Free</span><a href="../../free-tools/">All free tools</a><a href="../../diagnostic/">Builder Diagnostic</a><a href="../../archetypes/">Builder Archetypes</a><a href="../../claude-skills/">Claude skills</a><a href="../../glossary/">Glossary</a></div>
+      <div><span class="m">Read</span><a href="../../guides/">Guides</a><a href="../../newsletter/">Newsletter</a><a href="../../newsletter/#archive">All issues</a></div>
+      <div><span class="m">Company</span><a href="https://www.linkedin.com/in/madalenarugeroni">LinkedIn</a><a href="https://www.instagram.com/madalenarugeroni">Instagram</a><a href="https://x.com/Madalenaruger">X</a><a href="mailto:madalena@madgrowth.io">Email</a></div>
+    </div>
+    <div class="cols" style="padding-block:20px"><span class="m">© <span id="yr">2026</span> Madgrowth</span><span class="m">Lisbon, Portugal</span><a class="m" href="../../privacy/">Privacy</a><a class="m" href="../../terms/">Terms</a></div>
+    <div class="wm" aria-hidden="true">madgrowth</div>
+  </div>
+</footer>
+<div class="bar"><span>Free · 3 minutes</span><a href="../../diagnostic/" data-event="diagnostic_cta_click">Find your business</a></div>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

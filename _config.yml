@@ -1,0 +1,3 @@
+# GitHub Pages: publish the generated site only
+exclude: [legacy, tools, data, docs, README.md]
+include: [2f49b80e736a40a58e88d6eaa985d1ff.txt]

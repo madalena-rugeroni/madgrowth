@@ -1,268 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>document.documentElement.classList.add("js");</script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to create a Claude skill: SKILL.md example · Madgrowth</title>
-  <meta name="description" content="How to create a Claude skill: folder structure, a SKILL.md example to copy, descriptions Claude triggers on, and installing it in Claude Code or the app.">
-  <meta name="author" content="Madalena Rugeroni">
-  <meta name="robots" content="index,follow,max-image-preview:large">
-  <link rel="canonical" href="https://www.madgrowth.io/guides/how-to-create-a-claude-skill/">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Madgrowth">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:url" content="https://www.madgrowth.io/guides/how-to-create-a-claude-skill/">
-  <meta property="og:title" content="How to create a Claude skill, with a working SKILL.md example">
-  <meta property="og:description" content="How to create a Claude skill: folder structure, a SKILL.md example to copy, descriptions Claude triggers on, and installing it in Claude Code or the app.">
-  <meta property="og:image" content="https://www.madgrowth.io/assets/img/og/guides/how-to-create-a-claude-skill.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="How to create a Claude skill (with a working example)">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="How to create a Claude skill, with a working SKILL.md example">
-  <meta name="twitter:description" content="How to create a Claude skill: folder structure, a SKILL.md example to copy, descriptions Claude triggers on, and installing it in Claude Code or the app.">
-  <meta name="twitter:image" content="https://www.madgrowth.io/assets/img/og/guides/how-to-create-a-claude-skill.jpg">
-  <link rel="apple-touch-icon" href="../../assets/img/logo.png">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230a0a0a'/%3E%3Ctext x='50' y='70' font-size='58' font-family='Helvetica,Arial,sans-serif' font-weight='bold' fill='%23fff' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="../../assets/css/style.css">
-
-  <!-- GA4 with Consent Mode: analytics cookies only after the visitor accepts -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    var mgConsent = null;
-    try { mgConsent = localStorage.getItem("mg_consent"); } catch (e) {}
-    gtag('consent', 'default', {
-      analytics_storage: mgConsent === 'granted' ? 'granted' : 'denied',
-      ad_storage: 'denied',
-      ad_user_data: 'denied',
-      ad_personalization: 'denied'
-    });
-    gtag('js', new Date());
-    gtag('config', 'G-6H3NDWYBL8');
-  </script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6H3NDWYBL8"></script>
-  <script src="../../assets/js/config.js"></script>
-
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://www.madgrowth.io/#org",
-      "name": "Madgrowth",
-      "url": "https://www.madgrowth.io/",
-      "logo": "https://www.madgrowth.io/assets/img/logo.png",
-      "email": "madalena@madgrowth.io",
-      "legalName": "Madalena Rugeroni, Unipessoal Lda",
-      "vatID": "PT517207427",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Lisbon",
-        "addressCountry": "PT"
-      },
-      "founder": {
-        "@id": "https://www.madgrowth.io/#madalena"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/madgrowth-io",
-        "https://x.com/Madalenaruger"
-      ],
-      "description": "Madgrowth helps leaders in tech with 5 to 10+ years of experience turn that experience into a business they own: a fractional role, a services business or software.",
-      "foundingDate": "2025"
-    },
-    {
-      "@type": "Person",
-      "@id": "https://www.madgrowth.io/#madalena",
-      "name": "Madalena Rugeroni",
-      "url": "https://www.madgrowth.io/about/",
-      "image": "https://www.madgrowth.io/assets/img/madalena.jpg",
-      "jobTitle": "Founder",
-      "worksFor": {
-        "@id": "https://www.madgrowth.io/#org"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/in/madalenarugeroni",
-        "https://x.com/Madalenaruger",
-        "https://www.crunchbase.com/person/madalena-rugeroni",
-        "https://getmazo.com",
-        "https://pwitech.medium.com/madalena-rugeroni-country-manager-at-too-good-to-go-9d58bfddda9a",
-        "https://lidermagazine.sapo.pt/autor/madalena-rugeroni/",
-        "https://eco.sapo.pt/especiais/madalena-rugeroni-quando-falava-da-too-good-to-go-havia-um-ceticismo-brutal/"
-      ],
-      "description": "Madalena Rugeroni is the founder of Madgrowth, where she helps leaders in tech turn what they know into a business they own: fractional roles, advisory practices, agencies and software. Ex-Google, former General Manager of Too Good To Go for Spain and Portugal, she has scaled startups from zero to $10M and advises founders on go-to-market. Based in Lisbon.",
-      "knowsAbout": [
-        "Go-to-market strategy",
-        "Positioning",
-        "Pricing",
-        "Offer design",
-        "Fractional leadership",
-        "Consulting business models",
-        "Startup growth",
-        "B2B SaaS"
-      ],
-      "alumniOf": [
-        {
-          "@type": "Organization",
-          "name": "Google"
-        },
-        {
-          "@type": "Organization",
-          "name": "Too Good To Go"
-        },
-        {
-          "@type": "Organization",
-          "name": "Bitpanda"
-        },
-        {
-          "@type": "Organization",
-          "name": "Amplemarket"
-        }
-      ],
-      "nationality": "PT",
-      "homeLocation": {
-        "@type": "Place",
-        "name": "Lisbon, Portugal"
-      }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.madgrowth.io/#website",
-      "url": "https://www.madgrowth.io/",
-      "name": "Madgrowth",
-      "publisher": {
-        "@id": "https://www.madgrowth.io/#org"
-      },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "Article",
-      "@id": "https://www.madgrowth.io/guides/how-to-create-a-claude-skill/#article",
-      "headline": "How to create a Claude skill (with a working example)",
-      "description": "How to create a Claude skill: folder structure, a SKILL.md example to copy, descriptions Claude triggers on, and installing it in Claude Code or the app.",
-      "url": "https://www.madgrowth.io/guides/how-to-create-a-claude-skill/",
-      "mainEntityOfPage": "https://www.madgrowth.io/guides/how-to-create-a-claude-skill/",
-      "image": "https://www.madgrowth.io/assets/img/og/guides/how-to-create-a-claude-skill.jpg",
-      "datePublished": "2026-09-18",
-      "dateModified": "2026-09-18",
-      "inLanguage": "en",
-      "author": {
-        "@id": "https://www.madgrowth.io/#madalena"
-      },
-      "publisher": {
-        "@id": "https://www.madgrowth.io/#org"
-      },
-      "isPartOf": {
-        "@id": "https://www.madgrowth.io/#website"
-      },
-      "keywords": "how to create claude skills, claude skills examples, claude code skills, SKILL.md example, claude skills",
-      "wordCount": 1635,
-      "citation": [
-        "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
-        "https://code.claude.com/docs/en/skills",
-        "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills",
-        "https://support.claude.com/en/articles/12512180-use-skills-in-claude"
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://www.madgrowth.io/guides/how-to-create-a-claude-skill/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Do Claude skills work on the free plan?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. According to the Claude help center, skills are available on Free, Pro, Max, Team and Enterprise plans. You need code execution turned on. In Claude Code, skills are just folders on your computer, so there's nothing to upload."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the difference between a Claude skill and a prompt?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A prompt lives in one conversation, and you paste it in again next time. You install a skill once. Claude loads it automatically when a request matches its description, so the same method runs every time."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can one skill work in both Claude Code and the Claude app?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. The same folder works in both, but they don't sync. Put the folder in your skills directory for Claude Code and upload it as a zip in the Claude app. Keep the description under 200 characters so the app accepts it."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long should a SKILL.md file be?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Long enough to hold the questions, the method, a quality checklist and the output template. Anthropic's docs describe the body as usually under 5,000 tokens. I'd move anything longer, like examples or a playbook per business type, into reference files."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are Claude skills safe to install?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Only if you trust the source. Anthropic warns that a skill can direct Claude to run tools or code. Read every file before you install a skill, especially scripts and anything that fetches content from the internet."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://www.madgrowth.io/guides/how-to-create-a-claude-skill/#breadcrumbs",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Madgrowth",
-          "item": "https://www.madgrowth.io/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guides",
-          "item": "https://www.madgrowth.io/guides/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "How to create a Claude skill",
-          "item": "https://www.madgrowth.io/guides/how-to-create-a-claude-skill/"
-        }
-      ]
-    }
-  ]
-}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to create a Claude skill: SKILL.md example · Madgrowth</title>
+<meta name="claude:search" content="Content page from madgrowth.io: How to create a Claude skill: folder structure, a SKILL.md example to copy, descriptions Claude triggers on, and installing it in Claude Code or the app.">
+<meta name="description" content="How to create a Claude skill: folder structure, a SKILL.md example to copy, descriptions Claude triggers on, and installing it in Claude Code or the app.">
+<meta name="author" content="Madalena Rugeroni">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://www.madgrowth.io/guides/how-to-create-a-claude-skill/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Madgrowth">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.madgrowth.io/guides/how-to-create-a-claude-skill/">
+<meta property="og:title" content="How to create a Claude skill: SKILL.md example">
+<meta property="og:description" content="How to create a Claude skill: folder structure, a SKILL.md example to copy, descriptions Claude triggers on, and installing it in Claude Code or the app.">
+<meta property="og:image" content="https://www.madgrowth.io/assets/img/og/guides/how-to-create-a-claude-skill.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to create a Claude skill: SKILL.md example">
+<meta name="twitter:description" content="How to create a Claude skill: folder structure, a SKILL.md example to copy, descriptions Claude triggers on, and installing it in Claude Code or the app.">
+<meta name="twitter:image" content="https://www.madgrowth.io/assets/img/og/guides/how-to-create-a-claude-skill.jpg">
+<link rel="alternate" type="application/rss+xml" title="Madgrowth newsletter" href="https://www.madgrowth.io/newsletter/feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230a0a0a'/%3E%3Ctext x='50' y='70' font-size='58' font-family='Helvetica,Arial,sans-serif' font-weight='bold' fill='%23fff' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="../../assets/img/logo.png">
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+var mgConsent=null;try{mgConsent=localStorage.getItem("mg_consent");}catch(e){}
+gtag('consent','default',{analytics_storage:mgConsent==='granted'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+gtag('js',new Date());gtag('config','G-6H3NDWYBL8');
 </script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6H3NDWYBL8"></script>
+<script src="../../assets/js/config.js"></script>
+<script src="../../assets/js/main.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.madgrowth.io/#org", "name": "Madgrowth", "url": "https://www.madgrowth.io/", "logo": "https://www.madgrowth.io/assets/img/logo.png", "email": "madalena@madgrowth.io", "legalName": "Madalena Rugeroni, Unipessoal Lda", "vatID": "PT517207427", "address": {"@type": "PostalAddress", "addressLocality": "Lisbon", "addressCountry": "PT"}, "founder": {"@id": "https://www.madgrowth.io/#madalena"}, "sameAs": ["https://www.linkedin.com/company/madgrowth-io", "https://x.com/Madalenaruger"], "description": "Madgrowth helps people build and scale a portfolio of online businesses with AI, and gives startup founders go-to-market advisory from 0 to $1M.", "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Madgrowth offers", "itemListElement": [{"@type": "Offer", "name": "The Agent Stack", "url": "https://www.madgrowth.io/stack/", "price": "399", "priceCurrency": "EUR", "itemOffered": {"@type": "Product", "name": "The Agent Stack", "description": "17 AI agents for Claude that take you from a business idea to a launched, priced offer."}}, {"@type": "Offer", "name": "Zero to Product", "url": "https://www.madgrowth.io/ai-course/", "price": "997", "priceCurrency": "EUR", "availability": "https://schema.org/PreOrder", "itemOffered": {"@type": "Course", "name": "Zero to Product", "description": "A no-code AI course where you build a website, a dashboard, an internal tool, AI agents and a product with payments, starting from the foundations.", "provider": {"@id": "https://www.madgrowth.io/#org"}}}, {"@type": "Offer", "name": "Portfolio Career Accelerator", "url": "https://www.madgrowth.io/portfolio-career-accelerator/", "price": "1990", "priceCurrency": "EUR", "availability": "https://schema.org/PreOrder", "itemOffered": {"@type": "Service", "name": "Portfolio Career Accelerator", "description": "A 15-person program with Madalena Rugeroni to turn your experience into businesses you own."}}, {"@type": "Offer", "name": "Startup go-to-market advisory", "url": "https://www.madgrowth.io/startups/", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "3000", "priceCurrency": "EUR", "unitText": "month"}, "itemOffered": {"@type": "Service", "name": "Startup go-to-market advisory", "description": "Weekly 1:1 go-to-market advisory for founders without a go-to-market leader. Five founders at a time."}}]}}, {"@type": "Person", "@id": "https://www.madgrowth.io/#madalena", "name": "Madalena Rugeroni", "url": "https://www.madgrowth.io/about/", "image": "https://www.madgrowth.io/assets/madalena.jpg", "jobTitle": "Founder", "worksFor": {"@id": "https://www.madgrowth.io/#org"}, "description": "Madalena Rugeroni is an ex-Googler and startup growth advisor. She led growth at Bitpanda, Too Good To Go and Amplemarket, scaled startups from zero to $10M, and now advises founders on go-to-market and helps leaders in tech build a portfolio career of online businesses with AI. She runs Madgrowth, Mazo, Favorite People and The AI Lab, and is based in Lisbon.", "sameAs": ["https://www.linkedin.com/in/madalenarugeroni", "https://www.instagram.com/madalenarugeroni", "https://x.com/Madalenaruger", "https://www.crunchbase.com/person/madalena-rugeroni", "https://getmazo.com", "https://www.the-ai-lab.ai", "https://pwitech.medium.com/madalena-rugeroni-country-manager-at-too-good-to-go-9d58bfddda9a", "https://lidermagazine.sapo.pt/autor/madalena-rugeroni/", "https://eco.sapo.pt/especiais/madalena-rugeroni-quando-falava-da-too-good-to-go-havia-um-ceticismo-brutal/"], "knowsAbout": ["Go-to-market strategy", "Positioning", "Pricing", "Offer design", "Portfolio careers", "Fractional leadership", "AI for business", "Startup growth", "B2B SaaS"], "alumniOf": [{"@type": "Organization", "name": "Google"}, {"@type": "Organization", "name": "Too Good To Go"}, {"@type": "Organization", "name": "Bitpanda"}, {"@type": "Organization", "name": "Amplemarket"}], "homeLocation": {"@type": "Place", "name": "Lisbon, Portugal"}}, {"@type": "WebSite", "@id": "https://www.madgrowth.io/#website", "url": "https://www.madgrowth.io/", "name": "Madgrowth", "publisher": {"@id": "https://www.madgrowth.io/#org"}, "inLanguage": "en"}, {"@type": "WebPage", "@id": "https://www.madgrowth.io/guides/how-to-create-a-claude-skill/#webpage", "url": "https://www.madgrowth.io/guides/how-to-create-a-claude-skill/", "name": "How to create a Claude skill: SKILL.md example · Madgrowth", "description": "How to create a Claude skill: folder structure, a SKILL.md example to copy, descriptions Claude triggers on, and installing it in Claude Code or the app.", "isPartOf": {"@id": "https://www.madgrowth.io/#website"}, "about": {"@id": "https://www.madgrowth.io/#org"}, "inLanguage": "en", "primaryImageOfPage": "https://www.madgrowth.io/assets/img/og/guides/how-to-create-a-claude-skill.jpg"}, {"@type": "Article", "@id": "https://www.madgrowth.io/guides/how-to-create-a-claude-skill/#article", "headline": "How to create a Claude skill (with a working example)", "description": "How to create a Claude skill: folder structure, a SKILL.md example to copy, descriptions Claude triggers on, and installing it in Claude Code or the app.", "url": "https://www.madgrowth.io/guides/how-to-create-a-claude-skill/", "mainEntityOfPage": "https://www.madgrowth.io/guides/how-to-create-a-claude-skill/", "image": "https://www.madgrowth.io/assets/img/og/guides/how-to-create-a-claude-skill.jpg", "datePublished": "2026-09-18", "dateModified": "2026-09-18", "inLanguage": "en", "author": {"@id": "https://www.madgrowth.io/#madalena"}, "publisher": {"@id": "https://www.madgrowth.io/#org"}, "isPartOf": {"@id": "https://www.madgrowth.io/#website"}, "keywords": "how to create claude skills, claude skills examples, claude code skills, SKILL.md example, claude skills", "wordCount": 1635, "citation": ["https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview", "https://code.claude.com/docs/en/skills", "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills", "https://support.claude.com/en/articles/12512180-use-skills-in-claude"]}, {"@type": "FAQPage", "@id": "https://www.madgrowth.io/guides/how-to-create-a-claude-skill/#faq", "mainEntity": [{"@type": "Question", "name": "Do Claude skills work on the free plan?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. According to the Claude help center, skills are available on Free, Pro, Max, Team and Enterprise plans. You need code execution turned on. In Claude Code, skills are just folders on your computer, so there's nothing to upload."}}, {"@type": "Question", "name": "What is the difference between a Claude skill and a prompt?", "acceptedAnswer": {"@type": "Answer", "text": "A prompt lives in one conversation, and you paste it in again next time. You install a skill once. Claude loads it automatically when a request matches its description, so the same method runs every time."}}, {"@type": "Question", "name": "Can one skill work in both Claude Code and the Claude app?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The same folder works in both, but they don't sync. Put the folder in your skills directory for Claude Code and upload it as a zip in the Claude app. Keep the description under 200 characters so the app accepts it."}}, {"@type": "Question", "name": "How long should a SKILL.md file be?", "acceptedAnswer": {"@type": "Answer", "text": "Long enough to hold the questions, the method, a quality checklist and the output template. Anthropic's docs describe the body as usually under 5,000 tokens. I'd move anything longer, like examples or a playbook per business type, into reference files."}}, {"@type": "Question", "name": "Are Claude skills safe to install?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you trust the source. Anthropic warns that a skill can direct Claude to run tools or code. Read every file before you install a skill, especially scripts and anything that fetches content from the internet."}}]}, {"@type": "BreadcrumbList", "@id": "https://www.madgrowth.io/guides/how-to-create-a-claude-skill/#breadcrumbs", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Madgrowth", "item": "https://www.madgrowth.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.madgrowth.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to create a Claude skill", "item": "https://www.madgrowth.io/guides/how-to-create-a-claude-skill/"}]}]}</script>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
 </head>
 <body>
-
-<div class="scroll-progress" id="scroll-progress"></div>
-
-<header class="site-header">
-  <nav class="nav wrap" aria-label="Main navigation">
-    <a class="brand" href="../../">madgrowth</a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">☰</button>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="../../guides/">Guides</a></li>
-      <li><a href="../../archetypes/">Archetypes</a></li>
-      <li><a href="../../about/">About</a></li>
-      <li><a href="../../#pricing">Products</a></li>
-      <li><a href="../../newsletter/">Newsletter</a></li>
-      <li><a class="btn btn-primary nav-cta" href="../../diagnostic/" data-event="diagnostic_cta_click">Find your best-fit business</a></li>
-    </ul>
-  </nav>
-</header>
-
+<header class="hd"><div class="w">
+  <a class="logo" href="../../">madgrowth<sup>©</sup></a>
+  <nav id="mnav" aria-label="Main"><a class="ul" href="../../ai-course/">Learn AI</a><a class="ul" href="../../portfolio-career/">Build a portfolio career</a><a class="ul" href="../../startups/">Grow your startup</a><a class="ul" href="../../newsletter/">Newsletter</a><a class="btn acc mcta" href="../../diagnostic/" data-event="diagnostic_cta_click">Free diagnostic<i>→</i></a></nav>
+  <a class="cta ul" href="../../diagnostic/" data-event="diagnostic_cta_click">Free diagnostic →</a>
+  <button class="mbtn" type="button" aria-expanded="false" aria-controls="mnav"><span>Menu</span><i aria-hidden="true"></i></button>
+</div></header>
 <main>
+<div class="lg">
   <div class="wrap article-hero">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Madgrowth</a> / <a href="../../guides/">Guides</a> / <span>How to create a Claude skill</span></nav>
     <span class="eyebrow">Guide</span>
@@ -275,7 +62,7 @@
 
   <article class="wrap article">
     <div class="prose">
-<p>A Claude skill is a folder with one file, SKILL.md, that tells Claude how to do a specific job and when to do it. To create one, you write a short description of when to use it, the steps Claude should follow and what the finished output looks like. Then you add the folder to Claude Code, or zip it and upload it in the Claude app.</p>
+<p>A <a class="gl" href="../../glossary/claude-skill/">Claude skill</a> is a folder with one file, SKILL.md, that tells Claude how to do a specific job and when to do it. To create one, you write a short description of when to use it, the steps Claude should follow and what the finished output looks like. Then you add the folder to Claude Code, or zip it and upload it in the Claude app.</p>
 
 <div class="tldr"><span class="eyebrow">The short answer</span><ul>
 <li>A skill is a folder named after the skill, with a SKILL.md file holding a name, a description and instructions.</li>
@@ -289,7 +76,7 @@
 <p>A Claude skill is a reusable set of instructions, plus optional reference files and scripts, that Claude loads only when a task needs it.</p>
 <p>Anthropic's <a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview" rel="noopener">Agent Skills documentation</a> describes three layers. The name and description are always loaded, at roughly 100 tokens per skill. The body of SKILL.md loads when the skill is triggered. Extra files load only when the instructions point to them.</p>
 <p>That design is why I like skills for business work. You can install fifteen of them and Claude only reads the one that fits the conversation. The rest sit there costing almost nothing, and the one you need runs the same method every time. You stop pasting the same prompt into every new chat.</p>
-<p>I build skills for my own businesses and sell a set of them as agents in <a href="../../stack/">The Stack</a>. So everything below comes from writing skills that have to produce a document someone can use the next morning.</p>
+<p>I build skills for my own businesses and sell a set of them as agents in <a href="../../stack/">The Agent Stack</a>. So everything below comes from writing skills that have to produce a document someone can use the next morning.</p>
 
 <h2>What goes inside a skill folder?</h2>
 <p>At minimum, a folder with the skill's name and a SKILL.md file inside it. Everything else is optional, and I'd leave it out until the skill actually needs it.</p>
@@ -342,7 +129,7 @@ which variant to test first and why.</code></pre>
 <li><strong>name</strong>: lowercase letters, numbers and hyphens, up to 64 characters. Anthropic's docs also reserve the words "claude" and "anthropic", so keep them out of the name.</li>
 <li><strong>description</strong>: what the skill does and when to use it. The developer docs allow up to 1,024 characters, but the <a href="https://support.claude.com/en/articles/12512198-how-to-create-custom-skills" rel="noopener">Claude help center</a> gives a 200-character limit for skills uploaded to the Claude app. My rule: stay under 200, and one file works everywhere.</li>
 </ul>
-<p>In Claude Code, the frontmatter can also decide who gets to start the skill. According to the <a href="https://code.claude.com/docs/en/skills" rel="noopener">Claude Code skills docs</a>, <code>disable-model-invocation: true</code> means only you can run it with <code>/skill-name</code>. I'd use that for anything you don't want Claude kicking off on its own.</p>
+<p>In <a class="gl" href="../../glossary/claude-code/">Claude Code</a>, the frontmatter can also decide who gets to start the skill. According to the <a href="https://code.claude.com/docs/en/skills" rel="noopener">Claude Code skills docs</a>, <code>disable-model-invocation: true</code> means only you can run it with <code>/skill-name</code>. I'd use that for anything you don't want Claude kicking off on its own.</p>
 
 <h2>How do you write a description Claude will actually use?</h2>
 <p>Write it as a trigger list: one clause on what the skill produces, then the phrases a person would type when they need it.</p>
@@ -350,7 +137,7 @@ which variant to test first and why.</code></pre>
 <div class="table-scroll"><table>
 <thead><tr><th>Weak description</th><th>Strong description</th></tr></thead>
 <tbody>
-<tr><td>Helps with pricing.</td><td>Sets a price for a consulting or fractional offer: floor rate, value, three options. Use when someone asks what to charge, day rate or retainer pricing.</td></tr>
+<tr><td>Helps with pricing.</td><td>Sets a price for a consulting or fractional offer: floor rate, value, three options. Use when someone asks what to charge, <a class="gl" href="../../glossary/day-rate/">day rate</a> or retainer pricing.</td></tr>
 <tr><td>Marketing assistant for founders.</td><td>Writes a LinkedIn content plan: pillars, point of view, weekly cadence. Use when someone asks what to post, for a content strategy or a personal brand plan.</td></tr>
 </tbody>
 </table></div>
@@ -364,7 +151,7 @@ which variant to test first and why.</code></pre>
 <li><strong>It has a quality bar.</strong> Add a short checklist Claude runs before answering, like the competitor test in the example above. This is where most of the quality comes from.</li>
 <li><strong>It ends with a template.</strong> Define the exact sections of the output. When a skill produces the same document every time, you can build a process on top of it.</li>
 </ol>
-<p>Once you have more than one skill, add a fifth thing: a shared context file. In The Stack, a setup skill writes the business model, stage and price band to one file, and every other skill reads it. Nobody answers the same questions fifteen times.</p>
+<p>Once you have more than one skill, add a fifth thing: a shared context file. In The Agent Stack, a setup skill writes the business model, stage and price band to one file, and every other skill reads it. Nobody answers the same questions fifteen times.</p>
 <p>It also lets each skill load a different reference file for services, software or product businesses, so SKILL.md stays short instead of carrying every variant.</p>
 
 <h2>How do you install and test your skill?</h2>
@@ -405,7 +192,7 @@ which variant to test first and why.</code></pre>
 
 <div class="article-cta">
 <h2>Skip the build: skills for your business</h2>
-<p>If you'd rather use skills than write them, <a href="../../claude-skills/">The Stack</a> is 15 AI agents that install as Claude skills. They cover go/no-go, positioning, pricing, offers and launches for each business model. Start with the free Expertise Audit, which comes with the Builder Diagnostic.</p>
+<p>If you'd rather use skills than write them, <a href="../../claude-skills/">The Agent Stack</a> is 17 AI agents that install as Claude skills. They cover go/no-go, positioning, pricing, offers and launches for each business model. Start with the free Expertise Audit, which comes with the Builder Diagnostic.</p>
 <a class="btn btn-primary" href="../../diagnostic/">Get the free Expertise Audit →</a>
 </div>
 
@@ -434,57 +221,26 @@ which variant to test first and why.</code></pre>
       </div>
     </div>
   </article>
+</div>
 </main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-about">
-        <a class="brand" href="../../">madgrowth</a>
-        <p>AI agents and 1:1 advisory for leaders in tech starting their own business.</p>
-        <a class="footer-person" href="../../about/">
-          <img src="../../assets/img/madalena.jpg" alt="" width="40" height="40" loading="lazy">
-          <span><strong>Madalena Rugeroni</strong>Founder of Madgrowth, Mazo and Favorite People</span>
-        </a>
-      </div>
-      <nav class="footer-col" aria-label="Products">
-        <h2>Products</h2>
-        <ul class="footer-list">
-          <li><a href="../../stack/">The Stack</a></li>
-          <li><a href="../../#build">The Build</a></li>
-          <li><a href="../../startups/">Startup GTM advisory</a></li>
-        </ul>
-      </nav>
-      <nav class="footer-col" aria-label="Free resources">
-        <h2>Free</h2>
-        <ul class="footer-list">
-          <li><a href="../../diagnostic/">Builder Diagnostic</a></li>
-          <li><a href="../../archetypes/">Builder Archetypes</a></li>
-          <li><a href="../../guides/">Guides</a></li>
-          <li><a href="../../claude-skills/">Claude skills</a></li>
-          <li><a href="../../newsletter/">Newsletter</a></li>
-        </ul>
-      </nav>
-      <nav class="footer-col" aria-label="Company">
-        <h2>Company</h2>
-        <ul class="footer-links">
-          <li><a href="../../about/">About Madalena</a></li>
-          <li><a href="mailto:madalena@madgrowth.io">Contact</a></li>
-          <li><a href="../../privacy/">Privacy</a></li>
-          <li><a href="../../terms/">Terms</a></li>
-        </ul>
-      </nav>
+<footer class="ft">
+  <div class="w">
+    <div class="cta" id="waitlist">
+      <span class="m">(Next step)</span>
+      <h2>Get the next issue <em>on Thursday.</em></h2>
+      <div class="acts"><form class="sub" data-kit="7572611" action="https://app.kit.com/forms/7572611/subscriptions" method="post"><label class="m" for="emf">Email address</label><div class="row"><input id="emf" type="email" name="email_address" required placeholder="you@company.com" autocomplete="email"><button class="btn acc" type="submit">Send me Thursday's issue<i>→</i></button></div><p class="m ok" hidden>You're in. Check your inbox for the welcome email (it sometimes lands in Promotions).</p><p class="m err" hidden>That didn't go through. Try again, or email madalena@madgrowth.io.</p></form></div>
     </div>
-    <div class="footer-news">
-      <div><strong>From operator to owner</strong><span>A weekly newsletter on building a business after tech. 3-minute read, every Thursday.</span></div>
-      <a class="btn btn-primary" href="../../newsletter/" data-event="newsletter_footer_click">Get the newsletter →</a>
+    <div class="cols">
+      <div><span class="m">Learn</span><a href="../../ai-course/">Zero to Product (AI course)</a><a href="https://www.the-ai-lab.ai" target="_blank" rel="noopener">The AI Lab, for companies</a><span class="m" style="margin-top:18px">Build</span><a href="../../portfolio-career/">Portfolio career</a><a href="../../stack/">The Agent Stack</a><a href="../../portfolio-career-accelerator/">Portfolio Career Accelerator</a><span class="m" style="margin-top:18px">Grow</span><a href="../../startups/">Startup advisory</a></div>
+      <div><span class="m">Free</span><a href="../../free-tools/">All free tools</a><a href="../../diagnostic/">Builder Diagnostic</a><a href="../../archetypes/">Builder Archetypes</a><a href="../../claude-skills/">Claude skills</a><a href="../../glossary/">Glossary</a></div>
+      <div><span class="m">Read</span><a href="../../guides/">Guides</a><a href="../../newsletter/">Newsletter</a><a href="../../newsletter/#archive">All issues</a></div>
+      <div><span class="m">Company</span><a href="https://www.linkedin.com/in/madalenarugeroni">LinkedIn</a><a href="https://www.instagram.com/madalenarugeroni">Instagram</a><a href="https://x.com/Madalenaruger">X</a><a href="mailto:madalena@madgrowth.io">Email</a></div>
     </div>
-    <div class="footer-bottom">
-      <span class="footer-social"><a href="https://www.linkedin.com/in/madalenarugeroni">LinkedIn</a><a href="https://x.com/Madalenaruger">X</a><a href="mailto:madalena@madgrowth.io">madalena@madgrowth.io</a></span>
-    </div>
+    <div class="cols" style="padding-block:20px"><span class="m">© <span id="yr">2026</span> Madgrowth</span><span class="m">Lisbon, Portugal</span><a class="m" href="../../privacy/">Privacy</a><a class="m" href="../../terms/">Terms</a></div>
+    <div class="wm" aria-hidden="true">madgrowth</div>
   </div>
 </footer>
-
-<script src="../../assets/js/main.js" defer></script>
+<div class="bar"><span>Free · 3 minutes</span><a href="../../diagnostic/" data-event="diagnostic_cta_click">Find your business</a></div>
+<script src="../../assets/site.js" defer></script>
 </body>
 </html>

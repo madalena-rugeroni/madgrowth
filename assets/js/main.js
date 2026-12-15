@@ -588,7 +588,7 @@
               say("You're in. Check your inbox for the welcome email (it sometimes lands in Promotions).", "ok");
               form.reset();
             }
-            track("newsletter_subscribe");
+            track(form.getAttribute("data-event-name") || "newsletter_subscribe");
           })
           .catch(function () {
             say("That didn't go through. Try again, or email madalena@madgrowth.io.", "err");

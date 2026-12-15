@@ -1,155 +1,346 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.madgrowth.io/</loc>
-    <lastmod>2026-10-01</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/diagnostic/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/stack/</loc>
-    <lastmod>2026-10-01</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/startups/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/newsletter/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/archetypes/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/archetypes/broadcaster/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/archetypes/advisor/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/archetypes/productizer/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/archetypes/venture-builder/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/archetypes/orchestrator/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/claude-skills/</loc>
-    <lastmod>2026-10-01</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/guides/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/guides/what-to-sell-after-tech/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/guides/how-to-go-fractional/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/guides/how-to-price-fractional-consulting/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/guides/fractional-consulting-or-software/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/guides/how-to-build-a-micro-saas/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/guides/how-to-build-an-audience-business/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/guides/how-to-start-an-agency/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/guides/how-to-sell-digital-products/</loc>
-    <lastmod>2026-10-01</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/guides/how-to-create-a-claude-skill/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/about/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/newsletter/on-a-call-with-greg-isenberg/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/newsletter/what-used-to-cost-50k-now-costs-50/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/newsletter/i-cant-code-i-built-a-saas-anyway/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/newsletter/a-track-record-nobody-knows-about/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/newsletter/money-questions-i-dont-usually-answer/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/newsletter/how-to-get-passive-income/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/newsletter/how-i-ended-up-here/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/newsletter/from-one-to-multiple-revenue-streams/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/newsletter/the-playbook-for-two-profitable-businesses/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/newsletter/3-5k-in-30-days-what-worked/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/newsletter/before-you-start-your-business-read-this/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/newsletter/the-offer-ladder/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/guides/fractional-executive-rates/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/guides/fractional-while-employed/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.madgrowth.io/guides/what-to-do-after-tech-layoff/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
+<url><loc>https://www.madgrowth.io/about/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+<url><loc>https://www.madgrowth.io/ai-course/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+<url><loc>https://www.madgrowth.io/archetypes/advisor/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/archetypes/broadcaster/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/archetypes/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+<url><loc>https://www.madgrowth.io/archetypes/orchestrator/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/archetypes/productizer/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/archetypes/venture-builder/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/claude-skills/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+<url><loc>https://www.madgrowth.io/diagnostic/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+<url><loc>https://www.madgrowth.io/free-tools/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/aarrr-pirate-metrics/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ab-testing/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/account-based-marketing/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/activation/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/advisory-retainer/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/aeo/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/affiliate-marketing/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/agentic-workflow/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ai-agent/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ai-app-builder/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ai-assistant/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ai-automation-agency/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ai-evals/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ai-hallucination/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ai-literacy/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ai-native-business/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ai-search/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ai-token/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ai-tool-stack/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ai-voice-agent/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ai-workflow-automation/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/angel-investor/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/annual-plan/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/api/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/arr/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/audience-business/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/b2b-saas/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/beachhead-market/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/bootstrapping/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/brand-voice/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/building-in-public/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/bundle-pricing/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/burn-rate/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/cac/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/call-to-action/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/cap-table/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/career-break/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/career-capital/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/case-study/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/churn/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/claude-code/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/claude-skill/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/click-through-rate/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/co-founder/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/coaching-business/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/cohort-analysis/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/cohort-based-course/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/cold-email/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/consulting/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/content-calendar/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/content-distribution/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/content-flywheel/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/content-marketing/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/content-pillar/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/content-repurposing/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/context-engineering/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/context-window/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/conversion-rate/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/creator-economy/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/creator-led-brand/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/crm/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/cross-promotion/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/custom-gpt/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/customer-discovery/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/customer-success/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/day-rate/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/default-alive/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/demand-generation/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/digital-product/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/dilution/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/discovery-call/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/downsell/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/due-diligence/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/email-list/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/embeddings/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/engagement-rate/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/entrepreneurship-through-acquisition/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/eu-ai-act/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/eu-vat-oss/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/evergreen-funnel/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/exit-strategy/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/expansion-revenue/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/financial-independence/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/fine-tuning/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/founder-led-sales/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/founder-market-fit/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/founding-member-pricing/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/fractional-cmo/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/fractional-cto/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/fractional-executive/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/free-trial/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/freelancing/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/freemium/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/generative-ai/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/geo/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ghostwriting/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/go-to-market/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/golden-handcuffs/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/gross-margin/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/growth-loop/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/growth-marketing/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/high-ticket-offer/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/hook/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/icp/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/indie-hacker/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/info-product/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/interim-executive/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/internet-business/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/jobs-to-be-done/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/knowledge-business/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/land-and-expand/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/landing-page/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/large-language-model/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/lead-generation/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/lead-magnet/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/lifestyle-business/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/linkedin-carousel/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/low-code/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/low-ticket-offer/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ltv/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/marketing-attribution/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/marketing-funnel/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/membership-site/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/merchant-of-record/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/messaging/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/micro-acquisition/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/micro-saas/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/minimum-viable-product/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/moat/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/model-context-protocol/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/money-back-guarantee/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/moonlighting/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/mql-sql/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/mrr/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/multi-agent-system/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/multimodal-ai/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/multipreneur/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/net-revenue-retention/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/newsletter-referral-program/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/newsletter-sponsorship/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/no-code/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/non-compete-clause/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/north-star-metric/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/objection-handling/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/offer-ladder/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/one-person-business/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/online-community/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/online-course/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/open-rate/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/open-source-ai-model/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/option-pool/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/order-bump/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/outbound/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/owned-audience/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/paid-acquisition/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/paid-community/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/paid-newsletter/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/passive-income/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/payback-period/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/payment-link/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/personal-brand/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/personal-monopoly/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/personal-runway/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/pitch-deck/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/pivot/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/podcast-guesting/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/portfolio-career/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/positioning/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/pre-money-post-money-valuation/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/pre-sale/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/pre-seed/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/price-anchoring/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/pricing-page/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/product-launch/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/product-led-growth/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/product-market-fit/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/productized-service/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/prompt-engineering/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/ramen-profitable/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/recurring-revenue/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/referral-program/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/rented-audience/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/retainer/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/retention/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/retrieval-augmented-generation/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/revenue-based-financing/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/revenue-stream/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/rsu-vesting/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/runway/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/saas/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/safe-note/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/sales-led-growth/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/sales-page/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/sales-pipeline/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/seed-round/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/seo/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/series-a/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/severance-package/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/short-form-video/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/side-project/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/skill-stacking/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/social-proof/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/solopreneur/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/startup-accelerator/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/startup-advisor/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/startup/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/sweat-equity/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/template-business/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/term-sheet/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/thought-leadership/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/total-addressable-market/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/traction/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/tripwire-offer/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/unfair-advantage/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/unit-economics/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/upsell/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/user-generated-content/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/value-based-pricing/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/value-proposition/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/vector-database/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/venture-capital/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/vesting-cliff/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/vibe-coding/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/vibe-marketing/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/viral-coefficient/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/waitlist/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/welcome-sequence/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/glossary/win-rate/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/fractional-consulting-or-software/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/fractional-executive-rates/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/fractional-while-employed/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/go-to-market-strategy-early-stage-startup/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/how-to-build-a-micro-saas/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/how-to-build-an-ai-agent-without-code/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/how-to-build-an-audience-business/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/how-to-build-multiple-income-streams/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/how-to-create-a-claude-skill/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/how-to-get-first-b2b-customers/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/how-to-go-fractional/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/how-to-learn-ai-non-technical/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/how-to-price-b2b-saas/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/how-to-price-fractional-consulting/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/how-to-sell-digital-products/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/how-to-start-an-agency/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+<url><loc>https://www.madgrowth.io/guides/vibe-coding-for-beginners/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/what-is-a-portfolio-career/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/what-to-do-after-tech-layoff/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/what-to-sell-after-tech/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/guides/when-to-hire-head-of-growth/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.madgrowth.io/</loc><lastmod>2026-12-15</lastmod><priority>1.0</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/3-5k-in-30-days-what-worked/</loc><lastmod>2025-03-06</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/30-days-to-make-it-work-or-fail/</loc><lastmod>2026-01-29</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/a-monday-lesson-from-the-beach/</loc><lastmod>2025-10-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/a-track-record-nobody-knows-about/</loc><lastmod>2026-06-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/almost-30-days-of-silence/</loc><lastmod>2026-02-19</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/an-achievement-worth-more-than-money/</loc><lastmod>2025-07-31</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/before-you-go-back-to-your-to-do-list-read-this/</loc><lastmod>2025-05-22</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/before-you-start-your-business-read-this/</loc><lastmod>2025-02-27</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/from-one-to-multiple-revenue-streams/</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/guess-what-s-live-you-inspired-this/</loc><lastmod>2025-02-05</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/he-showed-up-at-1am/</loc><lastmod>2026-06-18</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/here-s-what-happens-when-you-stay-consistent-online/</loc><lastmod>2025-06-26</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/here-s-why-i-m-doubling-madgrowth-s-price-next-week/</loc><lastmod>2025-11-07</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/how-i-ended-up-here/</loc><lastmod>2025-11-28</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/how-to-get-passive-income/</loc><lastmod>2025-12-11</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/i-asked-one-question-50-people-said-yes/</loc><lastmod>2025-07-24</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/i-cant-code-i-built-a-saas-anyway/</loc><lastmod>2026-07-09</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/i-did-one-thing-before-i-had-a-product/</loc><lastmod>2026-10-29</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/i-gave-ai-a-login-here-s-what-happened/</loc><lastmod>2026-04-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/i-m-guilty-of-this-too/</loc><lastmod>2025-09-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/i-made-something-for-you/</loc><lastmod>2026-10-01</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/i-met-someone-i-d-bet-on/</loc><lastmod>2026-03-26</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/i-said-no-to-5k-then-someone-offered-10k/</loc><lastmod>2026-11-19</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/i-stopped-trying-to-keep-up/</loc><lastmod>2026-05-21</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/i-was-about-to-write-you-then-i-found-this/</loc><lastmod>2025-07-10</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/i-wasn-t-ready-but-i-did-it-anyway/</loc><lastmod>2025-03-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/is-your-idea-worth-building-find-out-now/</loc><lastmod>2025-06-19</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/money-questions-i-dont-usually-answer/</loc><lastmod>2026-07-27</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/most-people-avoid-this-you-shouldn-t/</loc><lastmod>2025-03-27</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/my-dad-asked-me-one-question/</loc><lastmod>2025-10-23</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/my-hardest-client-is-me/</loc><lastmod>2026-04-23</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/my-life-has-changed-for-the-better/</loc><lastmod>2026-12-10</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/on-a-call-with-greg-isenberg/</loc><lastmod>2026-09-21</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/quick-reminder-last-day-before-price-doubles/</loc><lastmod>2025-11-09</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/six-months-into-my-2026-goals/</loc><lastmod>2026-07-16</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/sometimes-all-you-need-is-a-bit-of-courage/</loc><lastmod>2025-04-10</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/start-before-you-re-ready/</loc><lastmod>2025-01-24</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-1-trap-entrepreneurs-fall-into/</loc><lastmod>2025-09-11</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-biggest-career-mistake-you-re-making-without-realizing/</loc><lastmod>2025-02-13</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-biggest-myth-we-ve-all-heard/</loc><lastmod>2025-08-21</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-email-i-sat-on-for-four-hours/</loc><lastmod>2026-08-20</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-gap-between-where-you-are-where-you-could-be/</loc><lastmod>2026-01-22</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-hardest-thing-i-gave-up-wasn-t-the-salary/</loc><lastmod>2026-05-14</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-hidden-cost-of-i-ll-do-it-later/</loc><lastmod>2025-10-09</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-most-underrated-growth-strategy-in-2025/</loc><lastmod>2025-05-01</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-new-playbook-for-building-lean-profitable-businesses/</loc><lastmod>2025-07-03</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-no-s-that-are-harder-to-say/</loc><lastmod>2026-04-30</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-offer-ladder/</loc><lastmod>2025-06-05</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-one-question-my-daughter-asked-me/</loc><lastmod>2025-06-12</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-playbook-for-two-profitable-businesses/</loc><lastmod>2025-04-17</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-real-reason-i-went-silent-last-week/</loc><lastmod>2025-08-14</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-system-that-gets-me-back-my-time-and-my-sanity/</loc><lastmod>2025-10-17</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-tenth-person-finally-made-me-listen/</loc><lastmod>2026-05-28</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-tools-i-run-my-business-on-and-what-they-cost/</loc><lastmod>2026-10-22</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/the-wake-up-call-you-don-t-want-to-get/</loc><lastmod>2025-10-30</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/this-conversation-keeps-repeating/</loc><lastmod>2026-01-15</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/we-re-missing-something-obvious/</loc><lastmod>2025-12-07</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/what-founders-are-doing-differently-in-2025-and-why-it-s-working/</loc><lastmod>2025-05-29</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/what-i-found-in-a-dusty-box-and-why-it-matters/</loc><lastmod>2025-11-20</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/what-i-got-wrong-about-freedom/</loc><lastmod>2026-06-11</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/what-i-ve-been-building-lately/</loc><lastmod>2026-03-19</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/what-if-you-had-more-options/</loc><lastmod>2025-02-20</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/what-if-you-re-already-closer-than-you-think-1/</loc><lastmod>2025-07-18</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/what-my-pilot-husband-taught-me-about-money/</loc><lastmod>2026-04-16</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/what-she-wrote-on-a-post-it/</loc><lastmod>2025-12-18</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/what-used-to-cost-50k-now-costs-50/</loc><lastmod>2026-08-07</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/why-i-made-more-in-2-months-than-in-3-years-and-what-that-means-for-you/</loc><lastmod>2025-04-24</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/why-i-turned-down-a-client-last-week/</loc><lastmod>2025-09-18</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/why-my-parents-still-don-t-understand-what-i-do/</loc><lastmod>2025-08-28</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/why-she-made-it-and-others-don-t/</loc><lastmod>2025-05-15</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/why-your-job-is-actually-making-you-broke-and-what-to-do-about-it/</loc><lastmod>2025-04-03</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/you-don-t-see-it-working-until-you-do/</loc><lastmod>2026-02-26</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/you-re-one-decision-away-from-freedom/</loc><lastmod>2025-03-20</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/you-re-overcomplicating-it/</loc><lastmod>2025-02-06</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/newsletter/you-re-sitting-on-a-mountain-of-value/</loc><lastmod>2025-01-30</lastmod><priority>0.6</priority></url>
+<url><loc>https://www.madgrowth.io/portfolio-career-accelerator/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+<url><loc>https://www.madgrowth.io/portfolio-career/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+<url><loc>https://www.madgrowth.io/stack/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+<url><loc>https://www.madgrowth.io/startups/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
 </urlset>

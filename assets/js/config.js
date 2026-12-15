@@ -7,18 +7,28 @@ window.MG = {
   // --- Stripe Payment Links (see README) ---
   // The Stack: 399€ one-time, self-serve.
   STRIPE_LINK_STACK: "https://buy.stripe.com/14AfZi5W91CmaKbcxj0Ny02",
+  // Zero to Product pre-order: 997€ one-time, VAT included, billing address
+  // collected. The course buttons come from AI_COURSE_PRESALE in tools/build_pages.py: change both together.
+  STRIPE_LINK_COURSE: "https://buy.stripe.com/eVq6oI0BPftc7xZ2WJ0Ny03",
 
   // --- Advertised prices, in EUR ---
   // Advertised price must equal the charged price, so these track Stripe.
-  // The Stack is 399 one-time, with no founding or promotional price beside
-  // it. STACK_PRICE_EUR is the value sent with the "purchase" event on
+  // The Agent Stack is 399 one-time, shown as a launch price that goes up
+  // to 499 (the real future price, never a crossed-out "was" price). STACK_PRICE_EUR is the value sent with the "purchase" event on
   // /stack/thanks/ — change it the same day the Stripe link and the page copy
   // change, or reported revenue silently misstates every sale.
   STACK_PRICE_EUR: 399,
 
+  // --- Tally: Cohort 1 application ---
+  // Every "Apply for Cohort 1" button links here. The pages are generated from
+  // BUILD_APPLY in tools/build_pages.py: change it there too. Fields: first
+  // name, email, "Why are you interested in being part of Cohort 1?"
+  // (5 checkboxes, pick several). All required.
+  TALLY_COHORT_1: "https://tally.so/r/Ger2AQ",
+
   // --- Calendly ---
   // Free 15-min fit check. Used ONLY on The Build card (per brief §3.5).
-  CALENDLY_FIT_CHECK: "https://calendly.com/madalena-madgrowth",
+  CALENDLY_FIT_CHECK: "https://calendly.com/madalena-madgrowth/fit-check",
 
   // --- Kit (ConvertKit) ---
   // Public form the diagnostic posts to.

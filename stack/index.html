@@ -1,626 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>document.documentElement.classList.add("js");</script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Stack: 15 AI agents to launch your business · Madgrowth</title>
-  <meta name="description" content="Fifteen AI agents that run in Claude or Codex to decide, position, package, price and launch your business, using frameworks from Dunford, Enns and Hormozi.">
-  <meta name="author" content="Madalena Rugeroni">
-  <meta name="robots" content="index,follow,max-image-preview:large">
-  <link rel="canonical" href="https://www.madgrowth.io/stack/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Madgrowth">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:url" content="https://www.madgrowth.io/stack/">
-  <meta property="og:title" content="The Stack: 15 AI agents to decide, position, package, price and launch">
-  <meta property="og:description" content="Fifteen AI agents that run in Claude or Codex to decide, position, package, price and launch your business, using frameworks from Dunford, Enns and Hormozi.">
-  <meta property="og:image" content="https://www.madgrowth.io/assets/img/og/stack.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="The Stack by Madgrowth: 15 AI agents, 399€ one-time">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="The Stack: 15 AI agents to decide, position, package, price and launch">
-  <meta name="twitter:description" content="Fifteen AI agents that run in Claude or Codex to decide, position, package, price and launch your business, using frameworks from Dunford, Enns and Hormozi.">
-  <meta name="twitter:image" content="https://www.madgrowth.io/assets/img/og/stack.jpg">
-  <link rel="apple-touch-icon" href="../assets/img/logo.png">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230a0a0a'/%3E%3Ctext x='50' y='70' font-size='58' font-family='Helvetica,Arial,sans-serif' font-weight='bold' fill='%23fff' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="../assets/css/style.css">
-
-  <!-- GA4 with Consent Mode: analytics cookies only after the visitor accepts -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    var mgConsent = null;
-    try { mgConsent = localStorage.getItem("mg_consent"); } catch (e) {}
-    gtag('consent', 'default', {
-      analytics_storage: mgConsent === 'granted' ? 'granted' : 'denied',
-      ad_storage: 'denied',
-      ad_user_data: 'denied',
-      ad_personalization: 'denied'
-    });
-    gtag('js', new Date());
-    gtag('config', 'G-6H3NDWYBL8');
-  </script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6H3NDWYBL8"></script>
-  <script src="../assets/js/config.js"></script>
-
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://www.madgrowth.io/#org",
-      "name": "Madgrowth",
-      "url": "https://www.madgrowth.io/",
-      "logo": "https://www.madgrowth.io/assets/img/logo.png",
-      "email": "madalena@madgrowth.io",
-      "legalName": "Madalena Rugeroni, Unipessoal Lda",
-      "vatID": "PT517207427",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Lisbon",
-        "addressCountry": "PT"
-      },
-      "founder": {
-        "@id": "https://www.madgrowth.io/#madalena"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/madgrowth-io",
-        "https://x.com/Madalenaruger"
-      ],
-      "description": "Madgrowth helps leaders in tech with 5 to 10+ years of experience turn that experience into a business they own: a fractional role, a services business or software.",
-      "foundingDate": "2025"
-    },
-    {
-      "@type": "Person",
-      "@id": "https://www.madgrowth.io/#madalena",
-      "name": "Madalena Rugeroni",
-      "url": "https://www.madgrowth.io/about/",
-      "image": "https://www.madgrowth.io/assets/img/madalena.jpg",
-      "jobTitle": "Founder",
-      "worksFor": {
-        "@id": "https://www.madgrowth.io/#org"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/in/madalenarugeroni",
-        "https://x.com/Madalenaruger",
-        "https://www.crunchbase.com/person/madalena-rugeroni",
-        "https://getmazo.com",
-        "https://pwitech.medium.com/madalena-rugeroni-country-manager-at-too-good-to-go-9d58bfddda9a",
-        "https://lidermagazine.sapo.pt/autor/madalena-rugeroni/",
-        "https://eco.sapo.pt/especiais/madalena-rugeroni-quando-falava-da-too-good-to-go-havia-um-ceticismo-brutal/"
-      ],
-      "description": "Madalena Rugeroni is the founder of Madgrowth, where she helps leaders in tech turn what they know into a business they own: fractional roles, advisory practices, agencies and software. Ex-Google, former General Manager of Too Good To Go for Spain and Portugal, she has scaled startups from zero to $10M and advises founders on go-to-market. Based in Lisbon.",
-      "knowsAbout": [
-        "Go-to-market strategy",
-        "Positioning",
-        "Pricing",
-        "Offer design",
-        "Fractional leadership",
-        "Consulting business models",
-        "Startup growth",
-        "B2B SaaS"
-      ],
-      "alumniOf": [
-        {
-          "@type": "Organization",
-          "name": "Google"
-        },
-        {
-          "@type": "Organization",
-          "name": "Too Good To Go"
-        },
-        {
-          "@type": "Organization",
-          "name": "Bitpanda"
-        },
-        {
-          "@type": "Organization",
-          "name": "Amplemarket"
-        }
-      ],
-      "nationality": "PT",
-      "homeLocation": {
-        "@type": "Place",
-        "name": "Lisbon, Portugal"
-      }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.madgrowth.io/#website",
-      "url": "https://www.madgrowth.io/",
-      "name": "Madgrowth",
-      "publisher": {
-        "@id": "https://www.madgrowth.io/#org"
-      },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://www.madgrowth.io/stack/#webpage",
-      "url": "https://www.madgrowth.io/stack/",
-      "name": "The Stack: 15 AI agents to launch your business · Madgrowth",
-      "description": "Fifteen AI agents that run in Claude or Codex to decide, position, package, price and launch your business, using frameworks from April Dunford, Blair Enns and Alex Hormozi. 399€ one-time.",
-      "isPartOf": {
-        "@id": "https://www.madgrowth.io/#website"
-      },
-      "about": {
-        "@id": "https://www.madgrowth.io/#org"
-      },
-      "primaryImageOfPage": {
-        "@type": "ImageObject",
-        "url": "https://www.madgrowth.io/assets/img/og/stack.jpg"
-      },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "Product",
-      "@id": "https://www.madgrowth.io/stack/#product",
-      "name": "The Stack",
-      "description": "Fifteen AI agents that run in Claude or Codex, classify your business and use the version for your model (services, software, product, local, media or marketplaces) to position, package, price and launch your offer. Includes the free Expertise Audit.",
-      "brand": {
-        "@id": "https://www.madgrowth.io/#org"
-      },
-      "image": "https://www.madgrowth.io/assets/img/og/stack.jpg",
-      "category": "AI agents for business strategy",
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.madgrowth.io/stack/",
-        "price": "399.00",
-        "priceCurrency": "EUR",
-        "availability": "https://schema.org/InStock",
-        "seller": {
-          "@id": "https://www.madgrowth.io/#org"
-        }
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://www.madgrowth.io/stack/#breadcrumbs",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Madgrowth",
-          "item": "https://www.madgrowth.io/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "The Stack",
-          "item": "https://www.madgrowth.io/stack/"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://www.madgrowth.io/stack/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is 399\u20ac a one-time price or a subscription?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "One-time. You pay 399\u20ac once, you keep all fifteen agents, and updates are free."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What do I need to run it?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Claude (app or Claude Code) or Codex. Each agent installs as a skill. You add them once and run them in your own account, so your business details stay with you."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How is this different from a set of prompts?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Each agent is a full workflow with its own questions, a version for each business model and an output template. They share one context file, so later agents use what earlier ones produced."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What if my business doesn't fit one model neatly?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The setup step picks the closest model and notes the hybrid, for example services with a digital product on the side. Each agent uses the main model and flags where the second one changes the advice."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What if I want help using it?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The Build is the same system with me 1:1 for three months."
-          }
-        }
-      ]
-    }
-  ]
-}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Agent Stack: 17 AI agents to launch a business · Madgrowth</title>
+<meta name="claude:search" content="Sales page for a toolkit of 17 AI agents that run in Claude to build, price and launch an online business. Shows how it works, every agent in a ruled grid, a price panel, other ways to get help and an FAQ, in an editorial layout.">
+<meta name="description" content="17 AI agents for Claude that take you from idea to a launched, priced offer. €399 one-time.">
+<meta name="author" content="Madalena Rugeroni">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://www.madgrowth.io/stack/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Madgrowth">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.madgrowth.io/stack/">
+<meta property="og:title" content="The Agent Stack: 17 AI agents to launch a business">
+<meta property="og:description" content="17 AI agents for Claude that take you from idea to a launched, priced offer. €399 one-time.">
+<meta property="og:image" content="https://www.madgrowth.io/assets/img/og/stack.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Agent Stack: 17 AI agents to launch a business">
+<meta name="twitter:description" content="17 AI agents for Claude that take you from idea to a launched, priced offer. €399 one-time.">
+<meta name="twitter:image" content="https://www.madgrowth.io/assets/img/og/stack.jpg">
+<link rel="alternate" type="application/rss+xml" title="Madgrowth newsletter" href="https://www.madgrowth.io/newsletter/feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230a0a0a'/%3E%3Ctext x='50' y='70' font-size='58' font-family='Helvetica,Arial,sans-serif' font-weight='bold' fill='%23fff' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="../assets/img/logo.png">
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+var mgConsent=null;try{mgConsent=localStorage.getItem("mg_consent");}catch(e){}
+gtag('consent','default',{analytics_storage:mgConsent==='granted'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+gtag('js',new Date());gtag('config','G-6H3NDWYBL8');
 </script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6H3NDWYBL8"></script>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/main.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.madgrowth.io/#org", "name": "Madgrowth", "url": "https://www.madgrowth.io/", "logo": "https://www.madgrowth.io/assets/img/logo.png", "email": "madalena@madgrowth.io", "legalName": "Madalena Rugeroni, Unipessoal Lda", "vatID": "PT517207427", "address": {"@type": "PostalAddress", "addressLocality": "Lisbon", "addressCountry": "PT"}, "founder": {"@id": "https://www.madgrowth.io/#madalena"}, "sameAs": ["https://www.linkedin.com/company/madgrowth-io", "https://x.com/Madalenaruger"], "description": "Madgrowth helps people build and scale a portfolio of online businesses with AI, and gives startup founders go-to-market advisory from 0 to $1M.", "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Madgrowth offers", "itemListElement": [{"@type": "Offer", "name": "The Agent Stack", "url": "https://www.madgrowth.io/stack/", "price": "399", "priceCurrency": "EUR", "itemOffered": {"@type": "Product", "name": "The Agent Stack", "description": "17 AI agents for Claude that take you from a business idea to a launched, priced offer."}}, {"@type": "Offer", "name": "Zero to Product", "url": "https://www.madgrowth.io/ai-course/", "price": "997", "priceCurrency": "EUR", "availability": "https://schema.org/PreOrder", "itemOffered": {"@type": "Course", "name": "Zero to Product", "description": "A no-code AI course where you build a website, a dashboard, an internal tool, AI agents and a product with payments, starting from the foundations.", "provider": {"@id": "https://www.madgrowth.io/#org"}}}, {"@type": "Offer", "name": "Portfolio Career Accelerator", "url": "https://www.madgrowth.io/portfolio-career-accelerator/", "price": "1990", "priceCurrency": "EUR", "availability": "https://schema.org/PreOrder", "itemOffered": {"@type": "Service", "name": "Portfolio Career Accelerator", "description": "A 15-person program with Madalena Rugeroni to turn your experience into businesses you own."}}, {"@type": "Offer", "name": "Startup go-to-market advisory", "url": "https://www.madgrowth.io/startups/", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "3000", "priceCurrency": "EUR", "unitText": "month"}, "itemOffered": {"@type": "Service", "name": "Startup go-to-market advisory", "description": "Weekly 1:1 go-to-market advisory for founders without a go-to-market leader. Five founders at a time."}}]}}, {"@type": "Person", "@id": "https://www.madgrowth.io/#madalena", "name": "Madalena Rugeroni", "url": "https://www.madgrowth.io/about/", "image": "https://www.madgrowth.io/assets/madalena.jpg", "jobTitle": "Founder", "worksFor": {"@id": "https://www.madgrowth.io/#org"}, "description": "Madalena Rugeroni is an ex-Googler and startup growth advisor. She led growth at Bitpanda, Too Good To Go and Amplemarket, scaled startups from zero to $10M, and now advises founders on go-to-market and helps leaders in tech build a portfolio career of online businesses with AI. She runs Madgrowth, Mazo, Favorite People and The AI Lab, and is based in Lisbon.", "sameAs": ["https://www.linkedin.com/in/madalenarugeroni", "https://www.instagram.com/madalenarugeroni", "https://x.com/Madalenaruger", "https://www.crunchbase.com/person/madalena-rugeroni", "https://getmazo.com", "https://www.the-ai-lab.ai", "https://pwitech.medium.com/madalena-rugeroni-country-manager-at-too-good-to-go-9d58bfddda9a", "https://lidermagazine.sapo.pt/autor/madalena-rugeroni/", "https://eco.sapo.pt/especiais/madalena-rugeroni-quando-falava-da-too-good-to-go-havia-um-ceticismo-brutal/"], "knowsAbout": ["Go-to-market strategy", "Positioning", "Pricing", "Offer design", "Portfolio careers", "Fractional leadership", "AI for business", "Startup growth", "B2B SaaS"], "alumniOf": [{"@type": "Organization", "name": "Google"}, {"@type": "Organization", "name": "Too Good To Go"}, {"@type": "Organization", "name": "Bitpanda"}, {"@type": "Organization", "name": "Amplemarket"}], "homeLocation": {"@type": "Place", "name": "Lisbon, Portugal"}}, {"@type": "WebSite", "@id": "https://www.madgrowth.io/#website", "url": "https://www.madgrowth.io/", "name": "Madgrowth", "publisher": {"@id": "https://www.madgrowth.io/#org"}, "inLanguage": "en"}, {"@type": "WebPage", "@id": "https://www.madgrowth.io/stack/#webpage", "url": "https://www.madgrowth.io/stack/", "name": "The Agent Stack: 17 AI agents to launch a business · Madgrowth", "description": "17 AI agents for Claude that take you from idea to a launched, priced offer. €399 one-time.", "isPartOf": {"@id": "https://www.madgrowth.io/#website"}, "about": {"@id": "https://www.madgrowth.io/#org"}, "inLanguage": "en", "primaryImageOfPage": "https://www.madgrowth.io/assets/img/og/stack.jpg"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Madgrowth", "item": "https://www.madgrowth.io/"}, {"@type": "ListItem", "position": 2, "name": "The Agent Stack: 17 AI agents to launch a business", "item": "https://www.madgrowth.io/stack/"}]}, {"@type": "FAQPage", "@id": "https://www.madgrowth.io/stack/#faq", "mainEntity": [{"@type": "Question", "name": "What do I need to run it?", "acceptedAnswer": {"@type": "Answer", "text": "A Claude Pro plan (about €20 a month) or higher, in the Claude app or Claude Code. Each agent installs as a Claude skill. You add them once and run them in your own account, so your business details stay with you. Trouble installing it? Email me at madalena@madgrowth.io and I'll help."}}, {"@type": "Question", "name": "How is this different from a set of prompts?", "acceptedAnswer": {"@type": "Answer", "text": "Each agent is a full workflow with its own questions, a version for each business model and an output template. They share one context file, so later agents use what earlier ones produced."}}, {"@type": "Question", "name": "What's new?", "acceptedAnswer": {"@type": "Answer", "text": "Two agents for growing your audience: LinkedIn Posts and Reels Editor. Everyone who has The Agent Stack gets them as a free update."}}, {"@type": "Question", "name": "Is it a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. You pay once and every future update is free. With the founding discount you pay €399 instead of €499, until 31 January 2027."}}, {"@type": "Question", "name": "What if my business doesn't fit one model neatly?", "acceptedAnswer": {"@type": "Answer", "text": "The setup step picks the closest model and notes the hybrid. Each agent uses the main model and flags where the second one changes the advice."}}, {"@type": "Question", "name": "What if I want help using it?", "acceptedAnswer": {"@type": "Answer", "text": "Apply for Cohort 1 of the Portfolio Career Accelerator to build with me in a group of 15. Running a startup? Book a call ."}}]}]}</script>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
-
-<div class="scroll-progress" id="scroll-progress"></div>
-
-<header class="site-header">
-  <nav class="nav wrap" aria-label="Main navigation">
-    <a class="brand" href="../">madgrowth</a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">☰</button>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="#how">How it Works</a></li>
-      <li><a href="#agents">The Agents</a></li>
-      <li><a href="#faq">FAQ</a></li>
-      <li><a class="btn btn-primary nav-cta" href="#" data-link="STRIPE_LINK_STACK" data-event="stack_checkout_click">Get the Stack · 399€</a></li>
-    </ul>
-  </nav>
-</header>
-
+<header class="hd"><div class="w">
+  <a class="logo" href="../">madgrowth<sup>©</sup></a>
+  <nav id="mnav" aria-label="Main"><a class="ul" href="../ai-course/">Learn AI</a><a class="ul" href="../portfolio-career/" aria-current="page">Build a portfolio career</a><a class="ul" href="../startups/">Grow your startup</a><a class="ul" href="../newsletter/">Newsletter</a><a class="btn acc mcta" href="https://buy.stripe.com/14AfZi5W91CmaKbcxj0Ny02" target="_blank" rel="noopener" data-event="stack_checkout_click">Get The Agent Stack · €399<i>→</i></a></nav>
+  <a class="cta ul" href="https://buy.stripe.com/14AfZi5W91CmaKbcxj0Ny02" target="_blank" rel="noopener" data-event="stack_checkout_click">Get The Agent Stack · €399 →</a>
+  <button class="mbtn" type="button" aria-expanded="false" aria-controls="mnav"><span>Menu</span><i aria-hidden="true"></i></button>
+</div></header>
 <main>
-
-  <!-- ============ Hero ============ -->
-  <section class="hero">
-    <div class="hero-bg" aria-hidden="true"></div>
-    <div class="wrap stack-hero">
-      <div>
-        <span class="eyebrow reveal">The Stack · 15 AI agents</span>
-        <h1 class="reveal">Fifteen AI agents that take you from idea to a launched, priced offer.</h1>
-        <p class="lead reveal">Answer eight questions once. Every agent after that runs the frameworks built for your exact business model — software, services, product, local or media.</p>
-        <div class="hero-ctas reveal">
-          <a class="btn btn-primary btn-magnetic" href="#" data-link="STRIPE_LINK_STACK" data-event="stack_checkout_click">Get the Stack · 399€ →</a>
-          <a class="textlink" href="#agents">See the fifteen agents ↓</a>
-        </div>
-        <p class="cta-note reveal">One-time payment. Free updates.</p>
-        <a class="founder-line reveal" href="../about/">
-          <img src="../assets/img/madalena.jpg" alt="Madalena Rugeroni" width="44" height="44" onerror="this.hidden=true">
-          <span><strong>Built by Madalena Rugeroni</strong> · ex-Google, advisor and investor · scaled startups from 0 to $10M in revenue</span>
-        </a>
-      </div>
-
-      <aside class="spec-card reveal" aria-label="What's in the Stack">
-        <div class="spec-top">
-          <span class="spec-name">The Stack</span>
-          <span class="spec-price">399€<small>one-time</small></span>
-        </div>
-        <ul class="spec-phases">
-          <li><span>15 agents</span><span>Idea → launch</span></li>
-          <li><span>6 business models</span><span>A version for each</span></li>
-          <li><span>50+ frameworks</span><span>Credited to their authors</span></li>
-          <li><span>Free Expertise Audit</span><span>Included</span></li>
-        </ul>
-        <p class="spec-note">Installs as skills in Claude (app or Claude Code) or Codex. Free updates, forever.</p>
-      </aside>
+<section class="sx w">
+  <div class="crumb"><a class="m ul" href="../">Madgrowth</a><span class="m">/</span><span class="m"><a class="ul" href="../portfolio-career/">Portfolio career</a></span><span class="m">/</span><span class="m">The Agent Stack</span></div>
+  <div class="cols">
+    <div class="txt">
+      <h1 class="d1 split"><span><span>17 AI agents for Claude.</span></span><span><span><em>Idea to launch.</em></span></span></h1>
+      <p class="lead">Answer eight questions once. Each agent then builds the next document: customer, offer, price, page, launch.</p>
+      <div class="acts"><a class="btn acc" href="https://buy.stripe.com/14AfZi5W91CmaKbcxj0Ny02" target="_blank" rel="noopener" data-event="stack_checkout_click">Get The Agent Stack · €399<i>→</i></a><a class="tl ul" href="#agents">See the agents</a></div>
+      <p class="m note">Founding discount: €399 instead of €499, until 31 January 2027 · One-off</p>
+      <p class="fl"><img src="../assets/madalena.jpg" alt="" width="44" height="44"><span><b>Madalena Rugeroni</b> · ex-Google · scaled startups from 0 to <span data-usd="$10M">€10M</span></span></p>
     </div>
-  </section>
+    <figure class="ph" data-r><img src="../assets/madalena.jpg" alt="Madalena Rugeroni" width="800" height="800"><figcaption><b>Madalena Rugeroni</b><span class="m">Founder of Madgrowth, Mazo, <br>Favorite People and The AI Lab</span></figcaption></figure>
+  </div>
+  <div class="logos"><span class="m">Built by an operator advising leaders from</span><div class="rows"><div class="mq slow"><div class="t"><img src="../assets/logos/pwc.png" alt="PwC" width="87" height="28" style="height:28px;width:auto" loading="lazy"><img src="../assets/logos/google.png" alt="Google" width="83" height="28" style="height:28px;width:auto" loading="lazy"><img src="../assets/logos/amazon.png" alt="Amazon" width="88" height="27" style="height:27px;width:auto" loading="lazy"><img src="../assets/logos/bitpanda.png" alt="Bitpanda" width="99" height="25" style="height:25px;width:auto" loading="lazy"><img src="../assets/logos/careem.png" alt="Careem" width="107" height="23" style="height:23px;width:auto" loading="lazy"><img src="../assets/logos/rtb-house.png" alt="Rtb House" width="149" height="18" style="height:18px;width:auto" loading="lazy"><img src="../assets/logos/delivery-hero.png" alt="Delivery Hero" width="67" height="35" style="height:35px;width:auto" loading="lazy"><img src="../assets/logos/sap.png" alt="SAP" width="70" height="35" style="height:35px;width:auto" loading="lazy"><img src="../assets/logos/uber.png" alt="Uber" width="72" height="25" style="height:25px;width:auto" loading="lazy"><img src="../assets/logos/microsoft.png" alt="Microsoft" width="103" height="23" style="height:23px;width:auto" loading="lazy"><img src="../assets/logos/glovo.png" alt="Glovo" width="83" height="28" style="height:28px;width:auto" loading="lazy"><img src="../assets/logos/mckinsey.png" alt="McKinsey" width="147" height="17" style="height:17px;width:auto" loading="lazy"><img src="../assets/logos/meta.png" alt="Meta" width="109" height="23" style="height:23px;width:auto" loading="lazy"><img src="../assets/logos/ebay.png" alt="eBay" width="76" height="31" style="height:31px;width:auto" loading="lazy"><img src="../assets/logos/talabat.png" alt="Talabat" width="105" height="23" style="height:23px;width:auto" loading="lazy"><img src="../assets/logos/vodafone.png" alt="Vodafone" width="98" height="25" style="height:25px;width:auto" loading="lazy"><img src="../assets/logos/servicenow.png" alt="ServiceNow" width="124" height="19" style="height:19px;width:auto" loading="lazy"><img src="../assets/logos/alibaba.png" alt="Alibaba" class="wl" width="73" height="32" style="height:32px;width:auto" loading="lazy"><img src="../assets/logos/salesforce.png" alt="Salesforce" width="53" height="38" style="height:38px;width:auto" loading="lazy"><img src="../assets/logos/tripadvisor.png" alt="Tripadvisor" width="104" height="23" style="height:23px;width:auto" loading="lazy"><img src="../assets/logos/deloitte.png" alt="Deloitte" width="113" height="22" style="height:22px;width:auto" loading="lazy"><img src="../assets/logos/ey.png" alt="EY" width="37" height="38" style="height:38px;width:auto" loading="lazy"><img src="../assets/logos/twitch.png" alt="Twitch" width="83" height="28" style="height:28px;width:auto" loading="lazy"><img src="../assets/logos/mercado-libre.png" alt="Mercado Libre" width="98" height="25" style="height:25px;width:auto" loading="lazy"><img src="../assets/logos/outsystems.png" alt="Outsystems" width="108" height="22" style="height:22px;width:auto" loading="lazy"><img src="../assets/logos/nokia.png" alt="Nokia" width="119" height="21" style="height:21px;width:auto" loading="lazy"><img src="../assets/logos/farfetch.png" alt="Farfetch" width="133" height="18" style="height:18px;width:auto" loading="lazy"><img src="../assets/logos/sword-health.png" alt="Sword Health" width="99" height="25" style="height:25px;width:auto" loading="lazy"><img src="../assets/logos/sonae.png" alt="Sonae" width="91" height="26" style="height:26px;width:auto" loading="lazy"></div><div class="t" aria-hidden="true"><img src="../assets/logos/pwc.png" data-alt="PwC" width="87" height="28" style="height:28px;width:auto" loading="lazy"><img src="../assets/logos/google.png" data-alt="Google" width="83" height="28" style="height:28px;width:auto" loading="lazy"><img src="../assets/logos/amazon.png" data-alt="Amazon" width="88" height="27" style="height:27px;width:auto" loading="lazy"><img src="../assets/logos/bitpanda.png" data-alt="Bitpanda" width="99" height="25" style="height:25px;width:auto" loading="lazy"><img src="../assets/logos/careem.png" data-alt="Careem" width="107" height="23" style="height:23px;width:auto" loading="lazy"><img src="../assets/logos/rtb-house.png" data-alt="Rtb House" width="149" height="18" style="height:18px;width:auto" loading="lazy"><img src="../assets/logos/delivery-hero.png" data-alt="Delivery Hero" width="67" height="35" style="height:35px;width:auto" loading="lazy"><img src="../assets/logos/sap.png" data-alt="SAP" width="70" height="35" style="height:35px;width:auto" loading="lazy"><img src="../assets/logos/uber.png" data-alt="Uber" width="72" height="25" style="height:25px;width:auto" loading="lazy"><img src="../assets/logos/microsoft.png" data-alt="Microsoft" width="103" height="23" style="height:23px;width:auto" loading="lazy"><img src="../assets/logos/glovo.png" data-alt="Glovo" width="83" height="28" style="height:28px;width:auto" loading="lazy"><img src="../assets/logos/mckinsey.png" data-alt="McKinsey" width="147" height="17" style="height:17px;width:auto" loading="lazy"><img src="../assets/logos/meta.png" data-alt="Meta" width="109" height="23" style="height:23px;width:auto" loading="lazy"><img src="../assets/logos/ebay.png" data-alt="eBay" width="76" height="31" style="height:31px;width:auto" loading="lazy"><img src="../assets/logos/talabat.png" data-alt="Talabat" width="105" height="23" style="height:23px;width:auto" loading="lazy"><img src="../assets/logos/vodafone.png" data-alt="Vodafone" width="98" height="25" style="height:25px;width:auto" loading="lazy"><img src="../assets/logos/servicenow.png" data-alt="ServiceNow" width="124" height="19" style="height:19px;width:auto" loading="lazy"><img src="../assets/logos/alibaba.png" data-alt="Alibaba" class="wl" width="73" height="32" style="height:32px;width:auto" loading="lazy"><img src="../assets/logos/salesforce.png" data-alt="Salesforce" width="53" height="38" style="height:38px;width:auto" loading="lazy"><img src="../assets/logos/tripadvisor.png" data-alt="Tripadvisor" width="104" height="23" style="height:23px;width:auto" loading="lazy"><img src="../assets/logos/deloitte.png" data-alt="Deloitte" width="113" height="22" style="height:22px;width:auto" loading="lazy"><img src="../assets/logos/ey.png" data-alt="EY" width="37" height="38" style="height:38px;width:auto" loading="lazy"><img src="../assets/logos/twitch.png" data-alt="Twitch" width="83" height="28" style="height:28px;width:auto" loading="lazy"><img src="../assets/logos/mercado-libre.png" data-alt="Mercado Libre" width="98" height="25" style="height:25px;width:auto" loading="lazy"><img src="../assets/logos/outsystems.png" data-alt="Outsystems" width="108" height="22" style="height:22px;width:auto" loading="lazy"><img src="../assets/logos/nokia.png" data-alt="Nokia" width="119" height="21" style="height:21px;width:auto" loading="lazy"><img src="../assets/logos/farfetch.png" data-alt="Farfetch" width="133" height="18" style="height:18px;width:auto" loading="lazy"><img src="../assets/logos/sword-health.png" data-alt="Sword Health" width="99" height="25" style="height:25px;width:auto" loading="lazy"><img src="../assets/logos/sonae.png" data-alt="Sonae" width="91" height="26" style="height:26px;width:auto" loading="lazy"></div></div></div></div>
+</section>
 
-  <!-- ============ How it works ============ -->
-  <section class="alt" id="how">
-    <div class="wrap">
-      <span class="eyebrow reveal reveal-d1">How it works</span>
-      <h2 class="reveal reveal-d2">Answer the setup questions once. Every agent uses them.</h2>
-      <div class="flow stagger">
-        <div class="flow-step reveal">
-          <span class="flow-num">1</span>
-          <h3>Classify your business</h3>
-          <p>Eight questions: model, stage, sales motion, price band, team, geography. A few minutes, once.</p>
-        </div>
-        <div class="flow-step reveal">
-          <span class="flow-num">2</span>
-          <h3>Load any agent</h3>
-          <p>It opens the version for your model. A fractional CMO pricing a retainer gets Blair Enns. A SaaS founder gets Madhavan Ramanujam.</p>
-        </div>
-        <div class="flow-step reveal">
-          <span class="flow-num">3</span>
-          <h3>Keep the document</h3>
-          <p>An ICP, an offer, a price, a page spec, a launch calendar. The next agent builds on it, so start wherever the pressure is.</p>
-        </div>
-      </div>
+<section class="sec w">
+  <div class="sh" data-r><span class="m">(01) How it works</span><h2 class="d2">Set it up once. <em>Start where it hurts.</em></h2></div>
+  <div data-r><ol class="rl"><li><span class="m">01</span><div><b>Classify your business</b><p>Eight questions on your model, stage, sales motion, price band and team. A few minutes, once.</p></div></li><li><span class="m">02</span><div><b>Load any agent</b><p>It opens the version for your model. A fractional CMO pricing a retainer gets Blair Enns. A SaaS founder gets Madhavan Ramanujam.</p></div></li><li><span class="m">03</span><div><b>Keep the document</b><p>An ICP, an offer, a price, a page spec, a launch calendar. The next agent builds on it.</p></div></li></ol></div>
+</section>
 
-      <div class="models-line reveal" id="models">
-        <span class="spec-label">A version for each model</span>
-        <div class="spec-models">
-          <span class="pill">Services</span><span class="pill">Software</span><span class="pill">Product</span><span class="pill">Local</span><span class="pill">Media</span><span class="pill">Marketplaces</span>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="sec night" id="agents">
+  <div class="w">
+    <div class="sh" data-r><span class="m">(02) The agents</span><h2 class="d2">Seventeen agents. <em>One system.</em></h2><p class="lead soft">Fifteen take you from idea to launch. Two new ones bring the customers in: LinkedIn Posts and Reels Editor.</p></div>
+    <div class="gc" data-r><div><span class="m">00 · Start</span><b>Setup</b><p>Eight questions once. Every agent reads them.</p></div><div><span class="m">00 · Start</span><b>Expertise Audit</b><p>Your three strongest angles, from the career you already have. Free.</p></div><div><span class="m">01 · Learn it</span><b>Talk to Customers</b><p>Ten conversations, and what you actually heard.</p></div><div><span class="m">02 · Learn it</span><b>Your Customer</b><p>An ICP with an evidence grade on every claim.</p></div><div><span class="m">03 · Package it</span><b>Your Offer</b><p>What's included, for whom, with what guarantee.</p></div><div><span class="m">04 · Package it</span><b>Pricing</b><p>A price you can defend, and the anchor that holds it.</p></div><div><span class="m">05 · Position it</span><b>Positioning</b><p>Why they pick you over the alternative.</p></div><div><span class="m">06 · Position it</span><b>Messaging</b><p>One core message, three proof-backed pillars.</p></div><div><span class="m">07 · Decide</span><b>Go / No-Go</b><p>A verdict on your idea, scored against how you work.</p></div><div><span class="m">08 · Launch it</span><b>Landing Page</b><p>A section-by-section page spec, copy included.</p></div><div><span class="m">09 · Launch it</span><b>Lead Magnet</b><p>One thing worth an email, and the bridge to paid.</p></div><div><span class="m">10 · Launch it</span><b>Launch</b><p>A day-by-day calendar, from warm list to launch day.</p></div><div><span class="m">11 · Launch it</span><b>Get Customers</b><p>Three channels to test, one to bet on.</p></div><div><span class="m">12 · Launch it</span><b>Convert</b><p>Your path from lead to paid, scripted.</p></div><div><span class="m">13 · Launch it</span><b>Retain</b><p>The first 90 days after they say yes.</p></div><div><span class="m">14 · Launch it</span><b>Founder Content</b><p>A point of view and a cadence you can keep.</p></div><div><span class="m">15 · Launch it</span><b>The Numbers</b><p>A 12-month model, and whether it works.</p></div><div class="new"><span class="m">16 · Grow your audience</span><b>LinkedIn Posts</b><p>Posts that get saved and shared, from your real material. Hooks, profile and a weekly plan.</p></div><div class="new"><span class="m">17 · Grow your audience</span><b>Reels Editor</b><p>Raw talking-head footage into finished Reels, TikToks and Shorts, in your editing style.</p></div></div>
+    <p class="soft" style="margin-top:40px;max-width:60em" data-r>No agent invents a method. Each runs published frameworks matched to your model, credited to their authors: April Dunford, Anthony Pierri, Blair Enns, Alex Hormozi, Bob Moesta, Madhavan Ramanujam, David C. Baker, Eugene Schwartz, Teresa Torres, Donald Miller, Jeff Walker, Brian Balfour, Daniel Priestley, Alan Weiss, Emma Stratton, Peep Laja, Marty Neumeier, Dan Ariely, Nir Eyal, Lara Acosta and Justin Welsh.</p>
+  </div>
+</section>
 
-  <!-- ============ The agents ============ -->
-  <section id="agents">
-    <div class="wrap">
-      <span class="eyebrow reveal reveal-d1">The agents</span>
-      <h2 class="reveal reveal-d2">Fifteen agents. One system.</h2>
-      <p class="lead reveal reveal-d3">Each one ends with a document, and the next one picks it up.</p>
-
-      <div class="step-ribbon reveal">
-        <div><strong>Learn it</strong><span>01–02</span></div>
-        <div><strong>Package it</strong><span>03–04</span></div>
-        <div><strong>Position it</strong><span>05–06</span></div>
-        <div><strong>Decide</strong><span>07</span></div>
-        <div><strong>Launch it</strong><span>08–15</span></div>
-      </div>
-
-      <p class="agent-pre reveal">Before agent 01: the <strong>setup step</strong>, eight questions that every agent reads, and the free <strong>Expertise Audit</strong> — your three strongest angles from the career you already have. Both included.</p>
-
-      <div class="agent-grid reveal">
-        <article class="agent"><span class="skill-num">01</span><h3>Your Customer</h3><p>An ICP with an evidence grade on every claim.</p></article>
-        <article class="agent"><span class="skill-num">02</span><h3>Your Offer</h3><p>What's included, for whom, with what guarantee.</p></article>
-        <article class="agent"><span class="skill-num">03</span><h3>Pricing</h3><p>A price you can defend, and the anchor that holds it.</p></article>
-        <article class="agent"><span class="skill-num">04</span><h3>Positioning</h3><p>Why they pick you over the alternative.</p></article>
-        <article class="agent"><span class="skill-num">05</span><h3>Messaging</h3><p>One core message, three proof-backed pillars.</p></article>
-        <article class="agent"><span class="skill-num">06</span><h3>Go / No-Go</h3><p>A verdict on your idea, scored against how you work.</p></article>
-        <article class="agent"><span class="skill-num">07</span><h3>Talk to Customers</h3><p>Ten conversations, and what you actually heard.</p></article>
-        <article class="agent"><span class="skill-num">08</span><h3>Landing Page</h3><p>A section-by-section page spec, copy included.</p></article>
-        <article class="agent"><span class="skill-num">09</span><h3>Lead Magnet</h3><p>One thing worth an email address, and the bridge to paid.</p></article>
-        <article class="agent"><span class="skill-num">10</span><h3>Launch</h3><p>A day-by-day calendar, from warm list to launch day.</p></article>
-        <article class="agent"><span class="skill-num">11</span><h3>Get Customers</h3><p>Three channels to test, one to bet on.</p></article>
-        <article class="agent"><span class="skill-num">12</span><h3>Convert</h3><p>Your path from lead to paid, scripted.</p></article>
-        <article class="agent"><span class="skill-num">13</span><h3>Retain</h3><p>The first 90 days after they say yes.</p></article>
-        <article class="agent"><span class="skill-num">14</span><h3>Founder Content</h3><p>A point of view and a cadence you can keep up.</p></article>
-        <article class="agent"><span class="skill-num">15</span><h3>The Numbers</h3><p>A 12-month model, and whether the economics work.</p></article>
-      </div>
-
-      <div class="fw-band reveal">
-        <p class="fw-intro">No agent invents a method. Each runs published frameworks, matched to your model and credited to their authors.</p>
-        <p class="fw-names">April Dunford · Blair Enns · Alex Hormozi · Bob Moesta · Madhavan Ramanujam · David C. Baker · Eugene Schwartz · Teresa Torres · Donald Miller · Jeff Walker · Brian Balfour · Anthony Pierri · Daniel Priestley · Alan Weiss · Emma Stratton · Peep Laja · Marty Neumeier · Dan Ariely · Nir Eyal</p>
-        <details class="fw-detail">
-          <summary>See the framework each agent runs for your model</summary>
-          <div class="fw-grid">
-            <div class="fw-item">
-              <h4><span class="skill-num">Free</span> Expertise Audit</h4>
-              <ul class="fw-list">
-                <li><span class="pill">All models</span><span>David C. Baker's test for experts: what you've done repeatedly, what people already come to you for and who has budget for it</span></li>
-              </ul>
-            </div>
-            <div class="fw-item">
-              <h4><span class="skill-num">Setup</span> Start</h4>
-              <ul class="fw-list">
-                <li><span class="pill">Covers</span><span>Business model, stage, sales motion, price band, solo or team, Builder Archetype, geography and build capacity</span></li>
-              </ul>
-            </div>
-            <div class="fw-item">
-              <h4><span class="skill-num">01</span> Your Customer</h4>
-              <ul class="fw-list">
-                <li><span class="pill">Services</span><span>Jobs to be done and trigger-moment mapping</span></li>
-                <li><span class="pill">Software</span><span>April Dunford's best-fit customer derivation</span></li>
-                <li><span class="pill">Product</span><span>Bob Moesta's Four Forces of Progress</span></li>
-              </ul>
-            </div>
-            <div class="fw-item">
-              <h4><span class="skill-num">02</span> Your Offer</h4>
-              <ul class="fw-list">
-                <li><span class="pill">All models</span><span>The Value Proposition Canvas</span></li>
-                <li><span class="pill">Services</span><span>Alex Hormozi's Grand Slam Offer</span></li>
-                <li><span class="pill">Software</span><span>Madhavan Ramanujam's leaders, fillers and killers</span></li>
-                <li><span class="pill">Product</span><span>Mark Joyner's The Irresistible Offer</span></li>
-              </ul>
-            </div>
-            <div class="fw-item">
-              <h4><span class="skill-num">03</span> Pricing</h4>
-              <ul class="fw-list">
-                <li><span class="pill">Services</span><span>Blair Enns's Pricing Creativity and Alan Weiss on value-based fees</span></li>
-                <li><span class="pill">Software</span><span>Madhavan Ramanujam's Monetizing Innovation</span></li>
-                <li><span class="pill">Product</span><span>Dan Ariely on anchoring and William Poundstone's Priceless</span></li>
-              </ul>
-            </div>
-            <div class="fw-item">
-              <h4><span class="skill-num">04</span> Positioning</h4>
-              <ul class="fw-list">
-                <li><span class="pill">Services</span><span>David C. Baker and Blair Enns on expertise positioning</span></li>
-                <li><span class="pill">Software</span><span>April Dunford's Obviously Awesome and Anthony Pierri</span></li>
-                <li><span class="pill">Product</span><span>Marty Neumeier, Al Ries and Jack Trout</span></li>
-                <li><span class="pill">Local</span><span>Category, geography and trust</span></li>
-                <li><span class="pill">Media</span><span>Beat, point of view and format</span></li>
-              </ul>
-            </div>
-            <div class="fw-item">
-              <h4><span class="skill-num">05</span> Messaging</h4>
-              <ul class="fw-list">
-                <li><span class="pill">Services</span><span>The expertise claim from Baker and Enns, and Donald Miller's StoryBrand</span></li>
-                <li><span class="pill">Software</span><span>Anthony Pierri's headline formula and Emma Stratton's Make It Punchy</span></li>
-                <li><span class="pill">Product</span><span>Copyhackers voice-of-customer research</span></li>
-              </ul>
-            </div>
-            <div class="fw-item">
-              <h4><span class="skill-num">06</span> Go / No-Go</h4>
-              <ul class="fw-list">
-                <li><span class="pill">Modes</span><span>Quick roast for a raw idea, full gate before you spend money, post-launch check once you have data</span></li>
-              </ul>
-            </div>
-            <div class="fw-item">
-              <h4><span class="skill-num">07</span> Talk to Customers</h4>
-              <ul class="fw-list">
-                <li><span class="pill">Services</span><span>Trigger-moment research and Blair Enns's diagnose-first method</span></li>
-                <li><span class="pill">Software</span><span>The Mom Test and Teresa Torres's Continuous Discovery Habits</span></li>
-                <li><span class="pill">Product</span><span>Bob Moesta's switch interview</span></li>
-              </ul>
-            </div>
-            <div class="fw-item">
-              <h4><span class="skill-num">08</span> Landing Page</h4>
-              <ul class="fw-list">
-                <li><span class="pill">Services</span><span>StoryBrand, or problem-agitate-solve long form</span></li>
-                <li><span class="pill">Software</span><span>Fletch and Anthony Pierri's homepage frameworks</span></li>
-                <li><span class="pill">Product</span><span>Eugene Schwartz's awareness levels</span></li>
-                <li><span class="pill">All models</span><span>Peep Laja's page scoring</span></li>
-              </ul>
-            </div>
-            <div class="fw-item">
-              <h4><span class="skill-num">09</span> Lead Magnet</h4>
-              <ul class="fw-list">
-                <li><span class="pill">Services</span><span>An audit or diagnostic</span></li>
-                <li><span class="pill">Software</span><span>A free tool</span></li>
-                <li><span class="pill">Product</span><span>A quiz</span></li>
-                <li><span class="pill">Local</span><span>A first-visit offer</span></li>
-                <li><span class="pill">Media</span><span>A content upgrade</span></li>
-              </ul>
-            </div>
-            <div class="fw-item">
-              <h4><span class="skill-num">10</span> Launch</h4>
-              <ul class="fw-list">
-                <li><span class="pill">Services</span><span>The founding-client offer</span></li>
-                <li><span class="pill">Software</span><span>Design partners, then beta, then launch week</span></li>
-                <li><span class="pill">Product</span><span>Jeff Walker's Product Launch Formula or the drop model</span></li>
-                <li><span class="pill">Local</span><span>Soft opening, then grand opening</span></li>
-                <li><span class="pill">Marketplaces</span><span>Supply first</span></li>
-              </ul>
-            </div>
-            <div class="fw-item">
-              <h4><span class="skill-num">11</span> Get Customers</h4>
-              <ul class="fw-list">
-                <li><span class="pill">All models</span><span>The Bullseye framework from Traction and Brian Balfour's channel-model fit</span></li>
-                <li><span class="pill">Services</span><span>Daniel Priestley's Key Person of Influence</span></li>
-                <li><span class="pill">Software</span><span>Balfour's Four Fits, Predictable Revenue or growth loops</span></li>
-                <li><span class="pill">Product</span><span>Paid acquisition unit economics</span></li>
-                <li><span class="pill">Marketplaces</span><span>Solving the cold-start problem</span></li>
-              </ul>
-            </div>
-            <div class="fw-item">
-              <h4><span class="skill-num">12</span> Convert</h4>
-              <ul class="fw-list">
-                <li><span class="pill">Services</span><span>Blair Enns's Win Without Pitching</span></li>
-                <li><span class="pill">Software</span><span>SPIN Selling, Sandler and Great Demo! for sales-led; activation for product-led</span></li>
-                <li><span class="pill">Product</span><span>Baymard checkout research and lifecycle flows</span></li>
-                <li><span class="pill">Local</span><span>The CLOSER sales framework</span></li>
-                <li><span class="pill">Media</span><span>Sponsor sales</span></li>
-              </ul>
-            </div>
-            <div class="fw-item">
-              <h4><span class="skill-num">13</span> Retain</h4>
-              <ul class="fw-list">
-                <li><span class="pill">Services</span><span>Kickoff to a quick win within 30 days</span></li>
-                <li><span class="pill">Software</span><span>Activation and net revenue retention</span></li>
-                <li><span class="pill">Product</span><span>Post-purchase flows, RFM segmentation and Nir Eyal's Hook model</span></li>
-                <li><span class="pill">Local</span><span>Rebooking at checkout</span></li>
-              </ul>
-            </div>
-            <div class="fw-item">
-              <h4><span class="skill-num">14</span> Founder Content</h4>
-              <ul class="fw-list">
-                <li><span class="pill">Services</span><span>David C. Baker's advice to publish the thinking you'd sell</span></li>
-                <li><span class="pill">Software</span><span>Andy Raskin's strategic narrative</span></li>
-                <li><span class="pill">Product</span><span>Founder story and distinctive brand assets</span></li>
-                <li><span class="pill">Media</span><span>An editorial system</span></li>
-              </ul>
-            </div>
-            <div class="fw-item">
-              <h4><span class="skill-num">15</span> The Numbers</h4>
-              <ul class="fw-list">
-                <li><span class="pill">All models</span><span>Lean Analytics' One Metric That Matters, unit economics (CAC, LTV, payback, contribution margin), bottom-up TAM and break-even</span></li>
-              </ul>
-            </div>
-          </div>
-        </details>
-      </div>
-
-      <!-- PRICE: 399€ one-time, no second price -->
-      <div class="stack-buy reveal">
-        <div>
-          <h3>All fifteen agents, plus the Expertise Audit</h3>
-          <p><strong>399€ one-time</strong> · free updates</p>
-        </div>
-        <a class="btn btn-primary btn-magnetic" href="#" data-link="STRIPE_LINK_STACK" data-event="stack_checkout_click">Get the Stack · 399€ →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FAQ ============ -->
-  <section class="alt" id="faq">
-    <div class="wrap">
-      <span class="eyebrow reveal reveal-d1">FAQ</span>
-      <h2 class="reveal reveal-d2">Questions, answered</h2>
-      <div class="faq-list stagger">
-        <details class="reveal">
-          <summary>Is 399€ a one-time price or a subscription?</summary>
-          <p>One-time. You pay 399€ once, you keep all fifteen agents, and updates are free.</p>
-        </details>
-        <details class="reveal">
-          <summary>What do I need to run it?</summary>
-          <p>Claude (app or Claude Code) or Codex. Each agent installs as a skill. You add them once and run them in your own account, so your business details stay with you.</p>
-        </details>
-        <details class="reveal">
-          <summary>How is this different from a set of prompts?</summary>
-          <p>Each agent is a full workflow with its own questions, a version for each business model and an output template. They share one context file, so later agents use what earlier ones produced.</p>
-        </details>
-        <details class="reveal">
-          <summary>What if my business doesn't fit one model neatly?</summary>
-          <p>The setup step picks the closest model and notes the hybrid, for example services with a digital product on the side. Each agent uses the main model and flags where the second one changes the advice.</p>
-        </details>
-        <details class="reveal">
-          <summary>What if I want help using it?</summary>
-          <p>The Build is the same system with me 1:1 for three months. <a href="../#pricing">Compare the options →</a></p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ Final CTA ============ -->
-  <section class="final-cta">
-    <div class="wrap stagger">
-      <h2 class="reveal">Build your offer with the agent that fits your business.</h2>
-      <p class="reveal">399€ one-time. Free updates. Or start free with the <a class="cta-link" href="../diagnostic/">Builder Diagnostic</a>.</p>
-      <a class="btn btn-primary btn-magnetic reveal" href="#" data-link="STRIPE_LINK_STACK" data-event="stack_checkout_click">Get the Stack · 399€</a>
-    </div>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-about">
-        <a class="brand" href="../">madgrowth</a>
-        <p>AI agents and 1:1 advisory for leaders in tech starting their own business.</p>
-        <a class="footer-person" href="../about/">
-          <img src="../assets/img/madalena.jpg" alt="" width="40" height="40" loading="lazy">
-          <span><strong>Madalena Rugeroni</strong>Founder of Madgrowth, Mazo and Favorite People</span>
-        </a>
-      </div>
-      <nav class="footer-col" aria-label="Products">
-        <h2>Products</h2>
-        <ul class="footer-list">
-          <li><a href="../stack/">The Stack</a></li>
-          <li><a href="../#build">The Build</a></li>
-          <li><a href="../startups/">Startup GTM advisory</a></li>
-        </ul>
-      </nav>
-      <nav class="footer-col" aria-label="Free resources">
-        <h2>Free</h2>
-        <ul class="footer-list">
-          <li><a href="../diagnostic/">Builder Diagnostic</a></li>
-          <li><a href="../archetypes/">Builder Archetypes</a></li>
-          <li><a href="../guides/">Guides</a></li>
-          <li><a href="../claude-skills/">Claude skills</a></li>
-          <li><a href="../newsletter/">Newsletter</a></li>
-        </ul>
-      </nav>
-      <nav class="footer-col" aria-label="Company">
-        <h2>Company</h2>
-        <ul class="footer-links">
-          <li><a href="../about/">About Madalena</a></li>
-          <li><a href="mailto:madalena@madgrowth.io">Contact</a></li>
-          <li><a href="../privacy/">Privacy</a></li>
-          <li><a href="../terms/">Terms</a></li>
-        </ul>
-      </nav>
-    </div>
-    <div class="footer-news">
-      <div><strong>From operator to owner</strong><span>A weekly newsletter on building a business after tech. 3-minute read, every Thursday.</span></div>
-      <a class="btn btn-primary" href="../newsletter/" data-event="newsletter_footer_click">Get the newsletter →</a>
-    </div>
-    <div class="footer-bottom">
-      <span class="footer-social"><a href="https://www.linkedin.com/in/madalenarugeroni">LinkedIn</a><a href="https://x.com/Madalenaruger">X</a><a href="mailto:madalena@madgrowth.io">madalena@madgrowth.io</a></span>
+<section class="sec w" id="price">
+  <div class="ed">
+    <div class="l" data-r><span class="m">(03) Pricing</span><h2 class="d2" style="margin-top:24px">One payment. <em>Every update.</em></h2></div>
+    <div class="r panel" data-r>
+      <div class="pbox"><span class="chip">Founding offer · Save €100</span><div class="price"><b>€399</b><span class="was">instead of €499<small>until 31 January 2027 · One-off</small></span></div></div>
+      <ol class="rl"><li><span class="m">01</span><div><b>All 17 agents</b><p>From first idea to launch and audience</p></div></li><li><span class="m">02</span><div><b>Six business models</b><p>Services, software, product, local, media and marketplaces</p></div></li><li><span class="m">03</span><div><b>50+ published frameworks</b><p>Credited to their authors</p></div></li><li><span class="m">04</span><div><b>Free Expertise Audit</b><p>Find your angle before you build</p></div></li><li><span class="m">05</span><div><b>Free updates, forever</b><p>New agents included</p></div></li></ol>
+      <div class="acts"><a class="btn acc" href="https://buy.stripe.com/14AfZi5W91CmaKbcxj0Ny02" target="_blank" rel="noopener" data-event="stack_checkout_click">Get The Agent Stack<i>→</i></a></div>
+      <p class="m">Needs Claude Pro (about €20 a month) · installs as Claude skills · your data stays in your account</p>
+      <p class="m">Trouble installing it? <a class="ul" href="mailto:madalena@madgrowth.io">Email me</a> and I'll help.</p>
     </div>
   </div>
-</footer>
+</section>
 
-<script src="../assets/js/main.js" defer></script>
+<section class="sec w rule">
+  <div class="sh" data-r><span class="m">(04) Want more help?</span><h2 class="d2">Do it yourself, <em>or with me.</em></h2></div>
+  <div class="idx" data-r><a class="ir" href="../stack/" data-cur="View"><span class="m">02</span><div class="nm"><span class="m lv">Do it yourself</span><h3>The Agent Stack</h3></div><p>17 AI agents that build your business with you, in Claude.</p><span class="pr">€399<span class="chip sm">Save €100</span><small>instead of €499 · until 31 Jan</small></span><span class="ar">→</span></a><a class="ir" href="../portfolio-career-accelerator/" data-cur="View"><span class="m">03</span><div class="nm"><span class="m lv">Build with me</span><h3>Portfolio Career Accelerator</h3></div><p>Build your portfolio career with me, in a group of 15.</p><span class="pr">€1,990<span class="chip sm">Save €500</span><small>instead of €2,490 · until 15 Feb</small></span><span class="ar">→</span></a><a class="ir" href="../startups/" data-cur="View"><span class="m">04</span><div class="nm"><span class="m lv">Grow with me</span><h3>Startup GTM Advisory</h3></div><p>1:1 go-to-market for founders from 0 to <span data-usd="$1M">€1M</span>.</p><span class="pr">€3,000<small>Per month</small></span><span class="ar">→</span></a></div>
+</section>
+
+<section class="sec w">
+  <div class="sh" data-r><span class="m">(05) Questions</span><h2 class="d2">Before you <em>buy.</em></h2></div>
+  <div data-r><div class="faq"><details><summary><span class="m">01</span><span>What do I need to run it?</span></summary><p>A Claude Pro plan (about €20 a month) or higher, in the Claude app or Claude Code. Each agent installs as a Claude skill. You add them once and run them in your own account, so your business details stay with you. Trouble installing it? Email me at <a href='mailto:madalena@madgrowth.io'>madalena@madgrowth.io</a> and I'll help.</p></details><details><summary><span class="m">02</span><span>How is this different from a set of prompts?</span></summary><p>Each agent is a full workflow with its own questions, a version for each business model and an output template. They share one context file, so later agents use what earlier ones produced.</p></details><details><summary><span class="m">03</span><span>What's new?</span></summary><p>Two agents for growing your audience: LinkedIn Posts and Reels Editor. Everyone who has The Agent Stack gets them as a free update.</p></details><details><summary><span class="m">04</span><span>Is it a subscription?</span></summary><p>No. You pay once and every future update is free. With the founding discount you pay €399 instead of €499, until 31 January 2027.</p></details><details><summary><span class="m">05</span><span>What if my business doesn't fit one model neatly?</span></summary><p>The setup step picks the closest model and notes the hybrid. Each agent uses the main model and flags where the second one changes the advice.</p></details><details><summary><span class="m">06</span><span>What if I want help using it?</span></summary><p>Apply for Cohort 1 of the <a href="../portfolio-career-accelerator/">Portfolio Career Accelerator</a> to build with me in a group of 15. Running a startup? <a href="../startups/">Book a call</a>.</p></details></div></div>
+</section>
+
+<section class="sec w rule lm" id="free">
+  <div class="ed">
+    <div class="l" data-r><span class="m">Free · 3 minutes</span><h2 class="d2" style="margin-top:20px">Not ready yet? <em>Start free.</em></h2><p class="lead soft" style="margin-top:20px">Take the Builder Diagnostic: find which business fits how you work, then get the free Expertise Audit and my Thursday newsletter by email.</p><div class="acts" style="margin-top:28px"><a class="btn acc" href="../diagnostic/">Take the free diagnostic<i>→</i></a></div></div>
+    <div class="r panel" data-r><b class="lmh">Or just get the newsletter</b><p class="m">One email a week on what I'm building with AI.</p><form class="sub" data-kit="7572611" action="https://app.kit.com/forms/7572611/subscriptions" method="post"><label class="m" for="lm">Email address</label><div class="row"><input id="lm" type="email" name="email_address" required placeholder="you@company.com" autocomplete="email"><button class="btn acc" type="submit">Subscribe<i>→</i></button></div><p class="m ok" hidden>You're in. Check your inbox for the welcome email (it sometimes lands in Promotions).</p><p class="m err" hidden>That didn't go through. Try again, or email madalena@madgrowth.io.</p></form></div>
+  </div>
+</section>
+</main>
+<footer class="ft">
+  <div class="w">
+    <div class="cta" id="waitlist">
+      <span class="m">(Next step)</span>
+      <h2>Start building <em>today.</em></h2>
+      <div class="acts"><a class="btn acc" href="https://buy.stripe.com/14AfZi5W91CmaKbcxj0Ny02" target="_blank" rel="noopener" data-event="stack_checkout_click">Get The Agent Stack · €399<i>→</i></a></div>
+    </div>
+    <div class="cols">
+      <div><span class="m">Learn</span><a href="../ai-course/">Zero to Product (AI course)</a><a href="https://www.the-ai-lab.ai" target="_blank" rel="noopener">The AI Lab, for companies</a><span class="m" style="margin-top:18px">Build</span><a href="../portfolio-career/">Portfolio career</a><a href="../stack/">The Agent Stack</a><a href="../portfolio-career-accelerator/">Portfolio Career Accelerator</a><span class="m" style="margin-top:18px">Grow</span><a href="../startups/">Startup advisory</a></div>
+      <div><span class="m">Free</span><a href="../free-tools/">All free tools</a><a href="../diagnostic/">Builder Diagnostic</a><a href="../archetypes/">Builder Archetypes</a><a href="../claude-skills/">Claude skills</a><a href="../glossary/">Glossary</a></div>
+      <div><span class="m">Read</span><a href="../guides/">Guides</a><a href="../newsletter/">Newsletter</a><a href="../newsletter/#archive">All issues</a></div>
+      <div><span class="m">Company</span><a href="https://www.linkedin.com/in/madalenarugeroni">LinkedIn</a><a href="https://www.instagram.com/madalenarugeroni">Instagram</a><a href="https://x.com/Madalenaruger">X</a><a href="mailto:madalena@madgrowth.io">Email</a></div>
+    </div>
+    <div class="cols" style="padding-block:20px"><span class="m">© <span id="yr">2026</span> Madgrowth</span><span class="m">Lisbon, Portugal</span><a class="m" href="../privacy/">Privacy</a><a class="m" href="../terms/">Terms</a></div>
+    <div class="wm" aria-hidden="true">madgrowth</div>
+  </div>
+</footer>
+<div class="bar"><span>The Agent Stack · €399</span><a href="https://buy.stripe.com/14AfZi5W91CmaKbcxj0Ny02" target="_blank" rel="noopener" data-event="stack_checkout_click">Get it</a></div>
+<script src="../assets/site.js" defer></script>
 </body>
 </html>
