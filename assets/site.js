@@ -101,9 +101,23 @@
           if (window.MGutil) MGutil.track(f.dataset.event || 'newsletter_subscribe', {page: location.pathname});
         })
         .catch(x => {
-          // The browser blocked the call (an ad blocker or a strict setting): send the form to Kit
-          // in this tab instead, so the signup still goes through and Kit shows its own thank-you page.
-          if (x instanceof TypeError) { HTMLFormElement.prototype.submit.call(f); return; }
+          // The browser blocked the call (an ad blocker, a strict setting or a sandboxed preview):
+          // post the form to Kit inside a hidden frame, so the signup still goes through and the
+          // visitor stays on this page and sees the thank-you here.
+          if (x instanceof TypeError) {
+            let sink = document.getElementById('kit-sink');
+            if (!sink) {
+              sink = document.createElement('iframe');
+              sink.id = sink.name = 'kit-sink'; sink.title = 'Signup'; sink.hidden = true;
+              sink.setAttribute('aria-hidden', 'true'); sink.tabIndex = -1;
+              document.body.appendChild(sink);
+            }
+            f.target = 'kit-sink';
+            HTMLFormElement.prototype.submit.call(f);
+            ok.hidden = false; f.querySelector('.row').hidden = true;
+            if (window.MGutil) MGutil.track(f.dataset.event || 'newsletter_subscribe', {page: location.pathname, via: 'frame'});
+            return;
+          }
           err.hidden = false;
         })
         .finally(() => { b.disabled = false; b.innerHTML = label; });
