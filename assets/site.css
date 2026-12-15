@@ -317,11 +317,11 @@ html.js .stmt.sc .soft{color:inherit}
 .lr8 img.wl{filter:brightness(0);opacity:.45}
 .lw{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
 .lw>div{display:grid;place-items:center;height:clamp(96px,9vw,140px);padding:16px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.lw img{max-width:80%;width:auto;filter:grayscale(1);opacity:.55;transition:filter .3s,opacity .3s}
-.lw img.wl{filter:brightness(0);opacity:.45}
+.lw img{max-width:80%;width:auto!important;height:auto!important;max-height:31px;object-fit:contain;filter:grayscale(1);opacity:.55;transition:filter .3s,opacity .3s}
+.lw img[src$="pwc.png"]{max-height:52px}.lw img.wl{filter:brightness(0);opacity:.45}
 .lw>div:hover img{filter:none;opacity:1}
 .lw .more .m{color:var(--mute)}
-@media(max-width:900px){.lw{grid-template-columns:repeat(3,minmax(0,1fr))}.lr8{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));justify-items:center;zoom:.8}}
+@media(max-width:900px){.lw{grid-template-columns:repeat(3,minmax(0,1fr))}.lw>div{height:84px;padding:12px}.lw img{max-height:22px;max-width:78%}.lw img[src$="pwc.png"]{max-height:38px}.lr8{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));justify-items:center;zoom:.8}}
 
 /* Startup logos rotate too */
 .mq img.inv{filter:invert(1) grayscale(1) brightness(1.15);mix-blend-mode:multiply;opacity:.6}
