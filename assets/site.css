@@ -321,7 +321,7 @@ html.js .stmt.sc .soft{color:inherit}
 .lw img.wl{filter:brightness(0);opacity:.45}
 .lw>div:hover img{filter:none;opacity:1}
 .lw .more .m{color:var(--mute)}
-@media(max-width:900px){.lw{grid-template-columns:repeat(3,minmax(0,1fr))}.lw>div{height:84px;padding:12px}.lw img{width:calc(var(--w)*.62)!important}.lr8{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));justify-items:center;zoom:.8}}
+@media(max-width:900px){.lw{grid-template-columns:repeat(3,minmax(0,1fr))}.lw>div{height:84px;padding:12px}.lw img{width:calc(var(--w)*.64)!important}.lr8{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));justify-items:center;zoom:.8}}
 
 /* Startup logos rotate too */
 .mq img.inv{filter:invert(1) grayscale(1) brightness(1.15);mix-blend-mode:multiply;opacity:.6}
