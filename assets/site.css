@@ -31,7 +31,7 @@ em,.serif{font-family:var(--f-s);font-style:italic;font-weight:400;letter-spacin
 .hd{position:fixed;inset:0 0 auto;z-index:40;color:var(--ink);background:transparent;transition:background-color .3s,box-shadow .3s}
 .hd.sc{background:var(--paper);box-shadow:0 1px 0 var(--rule)}
 .hd .w{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:76px;gap:20px}
-.logo{display:inline-flex;align-items:center;line-height:0}.logo img{height:24px;width:auto;display:block}
+.logo{font:600 21px/1 var(--f-d);letter-spacing:-.05em}
 .logo sup{font:400 11px var(--f-m);margin-left:2px}
 .hd nav{display:flex;gap:28px;font-size:14px}
 .hd .cta{justify-self:end;font-size:14px}
@@ -232,7 +232,7 @@ html.js .split>span:nth-child(2)>span{animation-delay:.07s}html.js .split>span:n
 .ft .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-block:32px;border-top:1px solid var(--rule)}
 .ft .cols div{display:grid;gap:8px;align-content:start;font-size:15px}
 .ft .cols a{color:#cfcdc7}.ft .cols a:hover{color:#fff}
-.ft .wm{padding:clamp(24px,4vw,56px) 0 clamp(32px,5vw,72px);line-height:0}.ft .wm img{width:100%;height:auto;display:block}
+.ft .wm{font:600 clamp(72px,19.6vw,370px)/.78 var(--f-d);letter-spacing:-.075em;white-space:nowrap;margin:0 0 -.07em -.04em;color:#ecebe6}
 @media(max-width:700px){.ft .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* sticky mobile bar */
