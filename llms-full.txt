@@ -6,7 +6,7 @@
 
 - [Learn AI: Zero to Product](https://www.madgrowth.io/ai-course/): a no-code AI course where you build real things: foundations (AI setup, projects and skills, Claude Code), then a website, a dashboard, an internal tool, AI agents and a product with payments. Self-paced video lessons with prompts and hands-on exercises. Founding discount: €997 instead of €1,497, until 3 May 2027. Opens on 3 May 2027; pre-orders are open now.
 - [Build a portfolio career](https://www.madgrowth.io/portfolio-career/): two ways to turn your experience into income you own.
-  - [The Agent Stack](https://www.madgrowth.io/stack/): Monthly subscription: €69 a month for the first 10 members (locked in), then €99 a month, cancel anytime. 19 AI agents that run inside Claude as a connector and take you from idea to a launched, priced offer: customer interviews, ICP, offer, pricing, positioning, messaging, go/no-go, landing page, lead magnet, launch, customer acquisition, conversion, retention, founder content, the numbers, LinkedIn posts and a Reels editor. Plus a setup step and the free Expertise Audit. Works on any Claude plan.
+  - [The Agent Stack](https://www.madgrowth.io/stack/): Monthly subscription: €99 a month, with a founding price of €69 a month for the first 10 members, cancel anytime. 19 AI agents that run inside Claude as a connector and take you from idea to a launched, priced offer: customer interviews, ICP, offer, pricing, positioning, messaging, go/no-go, landing page, lead magnet, launch, customer acquisition, conversion, retention, founder content, the numbers, LinkedIn posts and a Reels editor. Plus a setup step and the free Expertise Audit. Works on any Claude plan.
   - [Portfolio Career Accelerator](https://www.madgrowth.io/portfolio-career-accelerator/): a 15-person program with Madalena to build a portfolio of businesses. Founding discount: €1,990 instead of €2,490, until 15 February 2027. Cohort 1 starts on 15 February 2027 and runs for 6 weeks, with one live 1-hour group session a week. 6 monthly instalments available. The Agent Stack (€99 a month on its own) is included while the program runs. Applications for Cohort 1 are open.
 - [Grow my startup: Startup GTM advisory](https://www.madgrowth.io/startups/): weekly 1:1 go-to-market advisory for founders without a go-to-market leader, from 0 to €1M and beyond. €3,000 a month, 3-month minimum, five founders at a time. An alternative to hiring a fractional CMO. Starts with a free 20-minute call.
 
@@ -879,7 +879,7 @@ Too many permissions. An agent that can send, delete and pay is an agent that wi
 No stopping rule. Without "stop and ask if…", agents fill gaps with guesses.
 Forgetting hallucinations . Ask for sources on anything factual, and check the ones that matter.
 Use ready-made agents for your business
-The Agent Stack is 17 AI agents that install in Claude and take you from a business idea to a launched, priced offer. Or learn to build your own in Zero to Product .
+The Agent Stack is 19 AI agents inside Claude that take you step by step from a business idea to a priced offer and your first paying clients. Or learn to build your own in Zero to Product .
 See The Agent Stack →
 Questions people ask
 Can I build an AI agent without coding?
@@ -1708,7 +1708,7 @@ A pricing page review for B2B SaaS companies: written findings and a revised dra
 A two-week product analytics setup: tracking plan, implementation checklist and one dashboard.
 A security readiness assessment for a startup preparing for its first enterprise deals.
 An onboarding teardown: a recorded walkthrough of a product's first-run experience plus a prioritised fix list.
-My own Stack : 19 AI agents that take someone from idea to a launched, priced offer, 399€, delivered the moment they pay.
+My own Agent Stack : 19 AI agents inside Claude that take members from idea to a priced offer and their first paying clients, as a monthly membership.
 It also asks less of you than a fractional role: a defined piece of work with an end date, and no weekly seat in a leadership team.
 The path from service to product is short. Deliver the service, keep the templates and checklists you use internally, then sell those to the buyers who can't afford the service. The service pays for the product and tells you what goes in it.
 For most senior operators starting from zero, this is the order I'd recommend. If demand outgrows your calendar and you'd rather hire than productize, that's an agency, covered in how to start an agency .
