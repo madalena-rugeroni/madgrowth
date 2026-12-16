@@ -5,8 +5,8 @@
    ============================================================ */
 window.MG = {
   // --- Stripe Payment Links (see README) ---
-  // The Stack: 399€ one-time, self-serve.
-  STRIPE_LINK_STACK: "https://buy.stripe.com/14AfZi5W91CmaKbcxj0Ny02",
+  // The Agent Stack: monthly subscription, checkout served by the agent-stack app.
+  STRIPE_LINK_STACK: "https://stack.madgrowth.io/checkout",
   // Zero to Product pre-order: 997€ one-time, VAT included, billing address
   // collected. The course buttons come from AI_COURSE_PRESALE in tools/build_pages.py: change both together.
   STRIPE_LINK_COURSE: "https://buy.stripe.com/eVq6oI0BPftc7xZ2WJ0Ny03",
@@ -17,7 +17,7 @@ window.MG = {
   // to 499 (the real future price, never a crossed-out "was" price). STACK_PRICE_EUR is the value sent with the "purchase" event on
   // /stack/thanks/ — change it the same day the Stripe link and the page copy
   // change, or reported revenue silently misstates every sale.
-  STACK_PRICE_EUR: 399,
+  STACK_PRICE_EUR: 69,
 
   // --- Tally: Cohort 1 application ---
   // Every "Apply for Cohort 1" button links here. The pages are generated from

@@ -172,3 +172,19 @@
     [].forEach.call(document.querySelectorAll('[data-usd]'), function (e) { e.textContent = e.getAttribute('data-usd'); });
   } catch (e) {}
 })();
+
+/* The Agent Stack founding price: while founding spots are left, show the founding price and how many
+   spots remain; once they're gone, show the standard price. The count comes from the Stack app,
+   which records every Stripe checkout. If the call fails, the founding text stays as it is. */
+(function () {
+  var f = document.querySelectorAll('[data-stk="f"]');
+  if (!f.length || !window.fetch) return;
+  fetch('https://stack.madgrowth.io/api/spots').then(function (r) { return r.json(); }).then(function (d) {
+    if (d.founding_left > 0) {
+      [].forEach.call(document.querySelectorAll('[data-stk-left]'), function (e) { e.textContent = ' · ' + d.founding_left + ' left'; });
+      return;
+    }
+    [].forEach.call(f, function (e) { e.hidden = true; });
+    [].forEach.call(document.querySelectorAll('[data-stk="s"]'), function (e) { e.hidden = false; });
+  }).catch(function () {});
+})();
