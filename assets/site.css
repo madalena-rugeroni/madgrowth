@@ -587,3 +587,4 @@ p.anch{margin-top:10px;color:var(--mute)}
 .iss .more summary::-webkit-details-marker{display:none}
 .iss .more[open] summary{display:none}
 [data-stk][hidden]{display:none!important}
+.btn>[data-stk]{margin-left:-10px}
