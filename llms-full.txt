@@ -6,7 +6,7 @@
 
 - [Learn AI: Zero to Product](https://www.madgrowth.io/ai-course/): a no-code AI course where you build real things: foundations (AI setup, projects and skills, Claude Code), then a website, a dashboard, an internal tool, AI agents and a product with payments. Self-paced video lessons with prompts and hands-on exercises. Founding discount: €997 instead of €1,497, until 3 May 2027. Opens on 3 May 2027; pre-orders are open now.
 - [Build a portfolio career](https://www.madgrowth.io/portfolio-career/): two ways to turn your experience into income you own.
-  - [The Agent Stack](https://www.madgrowth.io/stack/): Monthly subscription: €69 a month for the first 10 members (locked in), then €99 a month, cancel anytime. 17 AI agents that run inside Claude as a connector and take you from idea to a launched, priced offer: customer interviews, ICP, offer, pricing, positioning, messaging, go/no-go, landing page, lead magnet, launch, customer acquisition, conversion, retention, founder content, the numbers, LinkedIn posts and a Reels editor. Plus a setup step and the free Expertise Audit. Works on any Claude plan.
+  - [The Agent Stack](https://www.madgrowth.io/stack/): Monthly subscription: €69 a month for the first 10 members (locked in), then €99 a month, cancel anytime. 19 AI agents that run inside Claude as a connector and take you from idea to a launched, priced offer: customer interviews, ICP, offer, pricing, positioning, messaging, go/no-go, landing page, lead magnet, launch, customer acquisition, conversion, retention, founder content, the numbers, LinkedIn posts and a Reels editor. Plus a setup step and the free Expertise Audit. Works on any Claude plan.
   - [Portfolio Career Accelerator](https://www.madgrowth.io/portfolio-career-accelerator/): a 15-person program with Madalena to build a portfolio of businesses. Founding discount: €1,990 instead of €2,490, until 15 February 2027. Cohort 1 starts on 15 February 2027 and runs for 6 weeks, with one live 1-hour group session a week. 6 monthly instalments available. The Agent Stack (€99 a month on its own) is included while the program runs. Applications for Cohort 1 are open.
 - [Grow my startup: Startup GTM advisory](https://www.madgrowth.io/startups/): weekly 1:1 go-to-market advisory for founders without a go-to-market leader, from 0 to €1M and beyond. €3,000 a month, 3-month minimum, five founders at a time. An alternative to hiring a fractional CMO. Starts with a free 20-minute call.
 
@@ -758,7 +758,7 @@ Talk to ten to fifteen people who run the workflow today. Rob Fitzpatrick's The 
 3. Pre-sell or run a concierge version
 A concierge MVP is your product delivered by hand while the customer pays as if it were software. You run the exports, build the report and send it every Monday. You learn how the work really gets done, and you find out whether anyone pays. I'd do this before writing a line of code.
 Pre-sales work the same way. Offer a founding-customer deal, like a discounted annual plan paid now for access when the first version ships. A few people paying in advance tell you more than a hundred signups.
-The Agent Stack's Go/No-Go agent runs this check for software ideas and gives a go, no-go or not-yet verdict, with the one assumption to test next. It's part of The Agent Stack , 17 agents that run in Claude.
+The Agent Stack's Go/No-Go agent runs this check for software ideas and gives a go, no-go or not-yet verdict, with the one assumption to test next. It's part of The Agent Stack , 19 agents that run in Claude.
 Can you build a micro SaaS MVP with AI tools?
 Yes. AI coding tools like Claude Code , Cursor and Lovable make it realistic for a product or growth leader to build a working first version, and for an engineering leader to build one in a few weeks of evenings. I built Mazo myself, and it's been billing since July 2026. Finding buyers is still the hard part, and AI won't do that for you.
 Build only the concierge workflow. The first version should do the one job customers already pay you to do by hand. Nothing more.
@@ -1166,7 +1166,7 @@ One giant skill. A skill that does positioning, pricing and a launch plan trigge
 No questions step. Without it, Claude fills the gaps with plausible guesses, and the document looks finished when it isn't.
 Installing skills you haven't read. Anthropic's docs warn that a skill can direct Claude to run tools or code. Only install skills you wrote or trust, and read every file first. Mine included.
 Skip the build: skills for your business
-If you'd rather use skills than write them, The Agent Stack is 17 AI agents that install as Claude skills. They cover go/no-go, positioning, pricing, offers and launches for each business model. Start with the free Expertise Audit, which comes with the Builder Diagnostic.
+If you'd rather use skills than write them, The Agent Stack is 19 AI agents that install as Claude skills. They cover go/no-go, positioning, pricing, offers and launches for each business model. Start with the free Expertise Audit, which comes with the Builder Diagnostic.
 Get the free Expertise Audit →
 Questions people ask
 Do Claude skills work on the free plan?
@@ -1525,7 +1525,7 @@ Monthly retainer Fractional leadership and ongoing advisory Predictable income. 
 Fixed price (value-based or productized) Audits, diagnostics, launches, defined projects Highest margin when you're efficient. Easy to buy. A productized version can sell from a page, no call needed. You carry the risk if you scope badly. It needs a clear result and a client who can put a number on its value.
 Jonathan Stark has been making the case against hourly billing for years: it punishes you for getting better. Alan Weiss ( Value-Based Fees ) and Blair Enns ( Pricing Creativity ) go further. They argue the fee should follow the value of the result.
 I agree with both. A day rate is a useful number to keep in your head and a weak thing to sell.
-The Agent Stack on this site is a simple productized example: 17 AI agents at a fixed 399€, delivered the moment you pay. The buyer knows the price and the scope before they pay.
+The Agent Stack on this site is a simple productized example: 19 AI agents at a fixed 399€, delivered the moment you pay. The buyer knows the price and the scope before they pay.
 How much do fractional executives charge in Europe?
 Senior interim and fractional leaders in Europe bill roughly 530€ to 1,650€ a day, depending mostly on the country. The INIMA 2025 European Survey (International Network of Interim Manager Associations, 800 interim managers in eleven countries, surveyed in January 2025) reports these net day rates billed on the last assignment, excluding expenses and VAT:
 Country Average day rate (2024 assignments)
@@ -1633,7 +1633,7 @@ My rule: if the buyer still needs you on a call to get the result, you're sellin
 The formats that fit experienced operators:
 Templates. One asset that saves one specific piece of work: a board deck, a hiring scorecard, a pricing calculator, an incident review doc.
 Toolkits. Several templates plus instructions for one job. For example, everything a new head of product needs for their first quarterly planning cycle.
-AI agents and Claude skills. A Claude skill is a folder of instructions (a SKILL.md file plus optional reference files) that Claude loads when a task matches it. You sell your method, and the buyer runs it on their own situation. This is the format I'd bet on for operators right now, because it applies your thinking to the buyer's case every time they run it. The Agent Stack is my example: 17 AI agents for positioning, pricing and launching a business, sold for 399€ and installed as Claude skills. The format itself is explained in Claude skills for business .
+AI agents and Claude skills. A Claude skill is a folder of instructions (a SKILL.md file plus optional reference files) that Claude loads when a task matches it. You sell your method, and the buyer runs it on their own situation. This is the format I'd bet on for operators right now, because it applies your thinking to the buyer's case every time they run it. The Agent Stack is my example: 19 AI agents for positioning, pricing and launching a business, sold for 399€ and installed as Claude skills. The format itself is explained in Claude skills for business .
 Self-serve courses. Recorded lessons with exercises, bought once and watched at the buyer's pace.
 Paid communities. A monthly membership around a shared problem. It only works if you show up every week, so I'd treat it as an audience business more than a product.
 A productized service is a fixed scope of work at a fixed price, sold like a product and delivered by you. You're still doing the work, so it sits outside the definition above. It's often the right first step anyway, so it gets its own section below.
@@ -1708,7 +1708,7 @@ A pricing page review for B2B SaaS companies: written findings and a revised dra
 A two-week product analytics setup: tracking plan, implementation checklist and one dashboard.
 A security readiness assessment for a startup preparing for its first enterprise deals.
 An onboarding teardown: a recorded walkthrough of a product's first-run experience plus a prioritised fix list.
-My own Stack : 17 AI agents that take someone from idea to a launched, priced offer, 399€, delivered the moment they pay.
+My own Stack : 19 AI agents that take someone from idea to a launched, priced offer, 399€, delivered the moment they pay.
 It also asks less of you than a fractional role: a defined piece of work with an end date, and no weekly seat in a leadership team.
 The path from service to product is short. Deliver the service, keep the templates and checklists you use internally, then sell those to the buyers who can't afford the service. The service pays for the product and tells you what goes in it.
 For most senior operators starting from zero, this is the order I'd recommend. If demand outgrows your calendar and you'd rather hire than productize, that's an agency, covered in how to start an agency .
@@ -1723,7 +1723,7 @@ Usually yes, but read your employment contract first. Check the clauses on outsi
 How long does it take to create an online course?
 It depends on scope, so I'd start with the smallest version that delivers one result. Pre-sell a live cohort and write the curriculum week by week as you teach it, so there's no long build before the first sale. Then edit the recordings into a self-serve course.
 Can you make money selling Claude skills?
-Yes, if the skill packages a method people already pay for and ends with an output they can use straight away. The buyers already work in Claude, so the market is smaller than for a PDF template, and the install step needs clear instructions. I sell The Agent Stack this way: 17 AI agents installed as Claude skills, 399€.
+Yes, if the skill packages a method people already pay for and ends with an output they can use straight away. The buyers already work in Claude, so the market is smaller than for a PDF template, and the install step needs clear instructions. I sell The Agent Stack this way: 19 AI agents installed as Claude skills, 399€.
 Should my first digital product be free?
 Give away one small piece and charge for the product itself. A free template collects emails and shows people how you think. Only a payment tells you the full product is worth building, so pre-sell the paid version at an early-buyer price.
 
