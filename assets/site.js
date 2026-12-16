@@ -181,7 +181,7 @@
   if (!f.length || !window.fetch) return;
   fetch('https://stack.madgrowth.io/api/spots').then(function (r) { return r.json(); }).then(function (d) {
     if (d.founding_left > 0) {
-      [].forEach.call(document.querySelectorAll('[data-stk-left]'), function (e) { e.textContent = ' · ' + d.founding_left + ' left'; });
+      [].forEach.call(document.querySelectorAll('[data-stk-left]'), function (e) { e.textContent = '\u00a0· ' + d.founding_left + ' left'; });
       return;
     }
     [].forEach.call(f, function (e) { e.hidden = true; });

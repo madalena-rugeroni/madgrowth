@@ -588,3 +588,4 @@ p.anch{margin-top:10px;color:var(--mute)}
 .iss .more[open] summary{display:none}
 [data-stk][hidden]{display:none!important}
 .btn>[data-stk]{margin-left:-10px}
+.offer{align-content:start}
