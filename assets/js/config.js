@@ -7,7 +7,7 @@ window.MG = {
   // --- Stripe Payment Links (see README) ---
   // The Agent Stack: monthly subscription, checkout served by the agent-stack app.
   STRIPE_LINK_STACK: "https://stack.madgrowth.io/checkout",
-  // Zero to Product pre-order: 997€ one-time, VAT included, billing address
+  // Zero to Product pre-order: 399€ one-time (founding price, link limited to 25 payments; 599€ after), VAT included, billing address
   // collected. The course buttons come from AI_COURSE_PRESALE in tools/build_pages.py: change both together.
   STRIPE_LINK_COURSE: "https://buy.stripe.com/eVq6oI0BPftc7xZ2WJ0Ny03",
 
