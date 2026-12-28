@@ -4,7 +4,7 @@
 
 ## Three paths
 
-- [Learn AI: Zero to Product](https://www.madgrowth.io/ai-course/): a no-code AI course where you build real things: foundations (AI setup, projects and skills, Claude Code), then a website, a dashboard, an internal tool, AI agents and a product with payments. Self-paced video lessons with prompts and hands-on exercises. Founding price: €399 instead of €599, for the first 25 buyers. Opens on 15 February 2027; pre-orders are open now.
+- [Learn AI: Zero to AI Product](https://www.madgrowth.io/ai-course/): a no-code AI course where you build real things: foundations (AI setup, projects and skills, Claude Code), then a website, a dashboard, an internal tool, AI agents and a product with payments. Self-paced video lessons with prompts and hands-on exercises. Founding price: €399 instead of €599, for the first 25 buyers. Opens on 15 February 2027; pre-orders are open now.
 - [Build a portfolio career](https://www.madgrowth.io/portfolio-career/): two ways to turn your experience into income you own.
   - [The Agent Stack](https://www.madgrowth.io/stack/): Monthly subscription: €99 a month, with a founding price of €69 a month for the first 10 members, cancel anytime. 19 AI agents that run inside Claude as a connector and take you from idea to a launched, priced offer: customer interviews, ICP, offer, pricing, positioning, messaging, go/no-go, landing page, lead magnet, launch, customer acquisition, conversion, retention, founder content, the numbers, LinkedIn posts and a Reels editor. Plus a setup step and the free Expertise Audit. Works on any Claude plan.
   - [Portfolio Career Accelerator](https://www.madgrowth.io/portfolio-career-accelerator/): a 15-person program with Madalena to build a portfolio of businesses. Founding discount: €1,990 instead of €2,490, until 14 March 2027. Cohort 1 starts on 22 March 2027 and runs for 6 weeks, with one live 1-hour group session a week. 6 monthly instalments available. The Agent Stack (€99 a month on its own) is included while the program runs. Applications for Cohort 1 are open.
@@ -879,7 +879,7 @@ Too many permissions. An agent that can send, delete and pay is an agent that wi
 No stopping rule. Without "stop and ask if…", agents fill gaps with guesses.
 Forgetting hallucinations . Ask for sources on anything factual, and check the ones that matter.
 Use ready-made agents for your business
-The Agent Stack is 19 AI agents inside Claude that take you step by step from a business idea to a priced offer and your first paying clients. Or learn to build your own in Zero to Product .
+The Agent Stack is 19 AI agents inside Claude that take you step by step from a business idea to a priced offer and your first paying clients. Or learn to build your own in Zero to AI Product .
 See The Agent Stack →
 Questions people ask
 Can I build an AI agent without coding?
@@ -1409,7 +1409,7 @@ Waiting until you "understand AI" to build. Understanding comes from building, n
 What can you do with AI once you've learned it?
 Three things, in rising order of payoff. You do your current job faster. You become the person on your team who knows how to build with it, which is a career advantage right now. And you can build products and services of your own, which is what I focus on: using AI to run a portfolio of small businesses that used to need a team.
 Learn it by building, with a structure
-Zero to Product is my no-code AI course. You build a website, a dashboard, an internal tool, AI agents and a product with payments, starting from the foundations.
+Zero to AI Product is my no-code AI course. You build a website, a dashboard, an internal tool, AI agents and a product with payments, starting from the foundations.
 See the course →
 Questions people ask
 How long does it take to learn AI as a beginner?
@@ -1888,7 +1888,7 @@ Getting stuck. After many changes, the AI can go in circles. When that happens, 
 Can you build a real business with vibe coding?
 Yes, at small scale. A micro SaaS , a paid tool or a set of internal tools for clients can all be built this way. I'd still bring in an engineer for a review before you handle sensitive data, and the skills that decide success are the same as ever: picking a buyer who pays, and reaching them. My guide on building a micro SaaS covers that side.
 Build five real things, with guidance
-Zero to Product takes you from your first page to a product with payments, with no code. Each module ends with something working.
+Zero to AI Product takes you from your first page to a product with payments, with no code. Each module ends with something working.
 See the course →
 Questions people ask
 What does vibe coding mean?
